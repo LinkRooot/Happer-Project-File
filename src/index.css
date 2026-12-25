@@ -1,0 +1,523 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --happer-yellow: #FCCD31;
+    --happer-yellow-hover: #EBB915;
+    --happer-yellow-soft: #FFE066;
+    --happer-ink: #141413;
+    --happer-text-accent: #8F6300;
+    --masto-orange: #FCCD31;
+    --masto-orange-soft: #FFE066;
+    --font-sans: 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+
+  /* Crisp accessible focus rings using Happer brand color */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #FCCD31;
+    outline-offset: 2px;
+  }
+
+  /* Tactile, smooth button & control transitions */
+  button,
+  a {
+    transition-timing-function: var(--ease-smooth);
+  }
+
+  button:not(:disabled):active {
+    transform: scale(0.98);
+  }
+
+  /* Consistent selection highlight */
+  ::selection {
+    background: rgba(252, 205, 49, 0.4);
+    color: #141413;
+  }
+
+  .dark ::selection {
+    background: rgba(252, 205, 49, 0.35);
+    color: #FFFFFF;
+  }
+}
+
+/* Brand Script Wordmark */
+.font-mastodon-brand {
+  font-family: 'Shrikhand', 'Lobster Two', cursive;
+  letter-spacing: 0.01em;
+}
+
+/* Smooth Motion Primitives (compositor-only: transform, opacity) */
+@keyframes happer-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes happer-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes happer-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes happer-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn,
+.animate-happer-fade {
+  animation: happer-fade-in 0.2s var(--ease-smooth) both;
+}
+
+.animate-happer-up {
+  animation: happer-fade-up 0.26s var(--ease-smooth) both;
+}
+
+.animate-happer-pop {
+  animation: happer-pop-in 0.22s var(--ease-smooth) both;
+}
+
+.animate-happer-slide-right {
+  animation: happer-slide-in-right 0.24s var(--ease-smooth) both;
+}
+
+/* Smooth 3-dot vertical typing indicator animation */
+@keyframes typing-dot-bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.typing-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  animation: typing-dot-bounce 1.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+/* Smooth message list & scroll inertia */
+.smooth-scroll {
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* iOS Liquid Glass Surface Primitives tuned for Happer */
+.liquid-glass {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(20, 20, 19, 0.06);
+  box-shadow: 0 12px 36px -12px rgba(20, 20, 19, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition: border-color 0.18s var(--ease-smooth), box-shadow 0.2s var(--ease-smooth), background-color 0.2s var(--ease-smooth);
+}
+
+.dark .liquid-glass {
+  background: rgba(22, 22, 25, 0.78);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.liquid-glass-subtle {
+  background: rgba(255, 255, 255, 0.68);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(20, 20, 19, 0.05);
+  transition: border-color 0.18s var(--ease-smooth), background-color 0.18s var(--ease-smooth), transform 0.18s var(--ease-smooth);
+}
+
+.dark .liquid-glass-subtle {
+  background: rgba(28, 28, 32, 0.66);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Warm ambient signup card glow matching #FCCD31 brand theme */
+.signup-card-glow {
+  box-shadow:
+    0 28px 80px -14px rgba(252, 205, 49, 0.34),
+    0 12px 32px -10px rgba(20, 20, 19, 0.12),
+    0 0 0 1px rgba(20, 20, 19, 0.06);
+}
+
+/* 10 Free Customizable Display Name Font Styles */
+.font-display-gg {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+.font-display-tempo {
+  font-family: 'Syne', 'Outfit', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.font-display-jellybean {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+}
+
+.font-display-monkey {
+  font-family: 'Righteous', cursive;
+  letter-spacing: 0.02em;
+}
+
+.font-display-sakura {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+}
+
+.font-display-modern {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 700;
+}
+
+.font-display-8bit {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.82em;
+  letter-spacing: -0.03em;
+}
+
+.font-display-mainframe {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.font-display-vampyre {
+  font-family: 'Cinzel Decorative', serif;
+  font-weight: 700;
+}
+
+.font-display-etna {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* 8 Free Customizable & Animated Display Name Effects (supports custom --name-color) */
+.name-effect-solid {
+  color: var(--name-color, inherit);
+}
+
+@keyframes name-gradient-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.name-effect-gradient {
+  background-image: linear-gradient(
+    95deg,
+    var(--name-color, #FCCD31) 0%,
+    color-mix(in srgb, var(--name-color, #FCCD31) 60%, #FFE066) 32%,
+    #EBB915 68%,
+    var(--name-color, #FCCD31) 100%
+  );
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: name-gradient-flow 3.6s ease-in-out infinite;
+}
+
+@keyframes name-neon-pulse {
+  0%,
+  100% {
+    text-shadow:
+      0 0 6px color-mix(in srgb, var(--name-color, #FCCD31) 75%, #FFFFFF),
+      0 0 14px color-mix(in srgb, var(--name-color, #FCCD31) 65%, transparent),
+      0 0 26px color-mix(in srgb, var(--name-color, #FCCD31) 38%, transparent);
+    filter: brightness(1);
+  }
+  50% {
+    text-shadow:
+      0 0 10px color-mix(in srgb, var(--name-color, #FCCD31) 95%, #FFFFFF),
+      0 0 22px color-mix(in srgb, var(--name-color, #FCCD31) 90%, transparent),
+      0 0 38px color-mix(in srgb, var(--name-color, #FCCD31) 60%, transparent);
+    filter: brightness(1.16);
+  }
+}
+
+.name-effect-neon {
+  color: var(--name-color, #B58400);
+  text-shadow:
+    0 0 10px rgba(252, 205, 49, 0.55),
+    0 0 22px rgba(252, 205, 49, 0.28);
+  animation: name-neon-pulse 2.2s ease-in-out infinite;
+}
+
+.dark .name-effect-neon {
+  color: var(--name-color, #FCCD31);
+}
+
+@keyframes name-toon-pop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    text-shadow: 2px 2px 0px rgba(20, 20, 19, 0.5);
+  }
+  50% {
+    transform: translateY(-1px) scale(1.025);
+    text-shadow:
+      2.5px 2.5px 0px rgba(20, 20, 19, 0.65),
+      0 0 10px color-mix(in srgb, var(--name-color, #FCCD31) 45%, transparent);
+  }
+}
+
+.name-effect-toon {
+  display: inline-block;
+  color: var(--name-color, #FCCD31);
+  -webkit-text-stroke: 0.8px #141413;
+  text-shadow: 2px 2px 0px rgba(20, 20, 19, 0.5);
+  animation: name-toon-pop 2.4s ease-in-out infinite;
+}
+
+.dark .name-effect-toon {
+  color: var(--name-color, #FCCD31);
+  -webkit-text-stroke: 0.8px #000000;
+  text-shadow: 2px 2px 0px rgba(252, 205, 49, 0.35);
+}
+
+@keyframes name-gummy-shine {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.name-effect-gummy {
+  background-image: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--name-color, #FCCD31) 80%, #EBB915) 0%,
+    var(--name-color, #FCCD31) 32%,
+    color-mix(in srgb, var(--name-color, #FCCD31) 30%, #FFFFFF) 50%,
+    var(--name-color, #FCCD31) 68%,
+    color-mix(in srgb, var(--name-color, #FCCD31) 75%, #8F6300) 100%
+  );
+  background-size: 230% 230%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  filter: drop-shadow(0 1px 2px color-mix(in srgb, var(--name-color, #FCCD31) 35%, transparent));
+  animation: name-gummy-shine 3s ease-in-out infinite;
+}
+
+@keyframes name-prism-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.name-effect-prism {
+  background-image: linear-gradient(
+    90deg,
+    var(--name-color, #FCCD31) 0%,
+    #EC4899 20%,
+    #8B5CF6 40%,
+    #06B6D4 60%,
+    #10B981 80%,
+    var(--name-color, #FCCD31) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: name-prism-flow 3.4s linear infinite;
+}
+
+@keyframes name-aurora-wave {
+  0% {
+    background-position: 0% 50%;
+    filter: drop-shadow(0 0 6px rgba(16, 185, 129, 0.25));
+  }
+  50% {
+    background-position: 100% 50%;
+    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--name-color, #0EA5E9) 45%, transparent));
+  }
+  100% {
+    background-position: 0% 50%;
+    filter: drop-shadow(0 0 6px rgba(16, 185, 129, 0.25));
+  }
+}
+
+.name-effect-aurora {
+  background-image: linear-gradient(
+    100deg,
+    #10B981 0%,
+    #0EA5E9 30%,
+    var(--name-color, #8B5CF6) 60%,
+    #34D399 85%,
+    #10B981 100%
+  );
+  background-size: 250% 250%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: name-aurora-wave 4.2s ease-in-out infinite;
+}
+
+@keyframes name-chrome-gleam {
+  0% {
+    background-position: 200% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.name-effect-chrome {
+  background-image: linear-gradient(
+    110deg,
+    color-mix(in srgb, var(--name-color, #64748B) 75%, #1E293B) 0%,
+    color-mix(in srgb, var(--name-color, #94A3B8) 55%, #E2E8F0) 35%,
+    #FFFFFF 50%,
+    color-mix(in srgb, var(--name-color, #475569) 75%, #0F172A) 65%,
+    color-mix(in srgb, var(--name-color, #94A3B8) 65%, #F8FAFC) 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: name-chrome-gleam 3.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .name-effect-gradient,
+  .name-effect-neon,
+  .name-effect-toon,
+  .name-effect-gummy,
+  .name-effect-prism,
+  .name-effect-aurora,
+  .name-effect-chrome {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Subtle smooth custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(252, 205, 49, 0.7);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(252, 205, 49, 0.55);
+}

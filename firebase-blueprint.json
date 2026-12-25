@@ -1,0 +1,682 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Core non-PII user identity metadata.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "username": { "type": "string", "minLength": 3, "maxLength": 32, "pattern": "^[a-z0-9_\\.]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "emailVerified": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["online", "idle", "dnd", "offline"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "username", "displayName", "emailVerified", "status", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII data strictly readable only by the account owner or platform admin.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "recoveryEmail": { "type": "string", "maxLength": 254 },
+        "twoFactorEnabled": { "type": "boolean" },
+        "privacyMsgPerm": { "type": "string", "enum": ["everyone", "friends", "none"], "maxLength": 16 },
+        "privacyFriendPerm": { "type": "string", "enum": ["everyone", "mutuals", "none"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "twoFactorEnabled", "privacyMsgPerm", "privacyFriendPerm", "createdAt", "updatedAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Customizable public user profile including fonts, effects, gradients, decorations, and community tag.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "username": { "type": "string", "minLength": 3, "maxLength": 32, "pattern": "^[a-z0-9_\\.]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "bio": { "type": "string", "maxLength": 500 },
+        "customActivity": { "type": "string", "maxLength": 80 },
+        "avatarUrl": { "type": "string", "maxLength": 2048 },
+        "bannerUrl": { "type": "string", "maxLength": 2048 },
+        "displayFont": { "type": "string", "maxLength": 32 },
+        "nameEffect": { "type": "string", "maxLength": 32 },
+        "nameColor": { "type": "string", "maxLength": 32 },
+        "accentColor": { "type": "string", "maxLength": 32 },
+        "profileGradient": { "type": "string", "maxLength": 512 },
+        "gradientPresetId": { "type": "string", "maxLength": 48 },
+        "gradientDirection": { "type": "string", "enum": ["to bottom", "to top", "to right", "to left", "135deg"], "maxLength": 24 },
+        "gradientIsCustom": { "type": "boolean" },
+        "gradientStopsSpec": { "type": "string", "maxLength": 256, "pattern": "^(#[0-9A-Fa-f]{6}@[0-9]{1,3}(\\|#[0-9A-Fa-f]{6}@[0-9]{1,3}){1,7})?$" },
+        "profileTheme": { "type": "string", "maxLength": 32 },
+        "namePlate": { "type": "string", "maxLength": 32 },
+        "avatarDecoration": { "type": "string", "maxLength": 64 },
+        "bannerDecoration": { "type": "string", "maxLength": 32 },
+        "communityTagText": { "type": "string", "maxLength": 24 },
+        "communityTagColor": { "type": "string", "maxLength": 32 },
+        "communityTagEmojiId": { "type": "string", "maxLength": 128 },
+        "communityTagEmojiUrl": { "type": "string", "maxLength": 2048 },
+        "communityTagEmojiName": { "type": "string", "maxLength": 32 },
+        "communityTagEmojiAnimated": { "type": "boolean" },
+        "profileRevision": { "type": "number" },
+        "profileUpdatedAtMs": { "type": "number" },
+        "visibility": { "type": "string", "enum": ["public", "friends", "private"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "username", "displayName", "bio", "displayFont", "nameEffect", "accentColor", "visibility", "createdAt", "updatedAt"]
+    },
+    "UserSession": {
+      "title": "UserSession",
+      "description": "Logged-in device session record for security auditing.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "deviceName": { "type": "string", "maxLength": 128 },
+        "platform": { "type": "string", "maxLength": 64 },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "deviceName", "platform", "active", "createdAt", "updatedAt"]
+    },
+    "FriendRequest": {
+      "title": "FriendRequest",
+      "description": "Pending, accepted, or rejected friend request between two users.",
+      "type": "object",
+      "properties": {
+        "fromUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "toUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["pending", "accepted", "rejected"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fromUid", "toUid", "status", "createdAt", "updatedAt"]
+    },
+    "Friendship": {
+      "title": "Friendship",
+      "description": "Confirmed directional friendship link owned by a user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "friendUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "friendUid", "createdAt"]
+    },
+    "BlockedUser": {
+      "title": "BlockedUser",
+      "description": "User block record owned by blockerUid.",
+      "type": "object",
+      "properties": {
+        "blockerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "blockedUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["blockerUid", "blockedUid", "createdAt"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "Direct 1-on-1 or Group conversation metadata.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "type": { "type": "string", "enum": ["dm", "group"], "maxLength": 16 },
+        "name": { "type": "string", "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 300 },
+        "iconUrl": { "type": "string", "maxLength": 2048 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "type", "name", "createdAt", "updatedAt"]
+    },
+    "ConversationMember": {
+      "title": "ConversationMember",
+      "description": "Membership subcollection document for a conversation.",
+      "type": "object",
+      "properties": {
+        "conversationId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "role": { "type": "string", "enum": ["admin", "member"], "maxLength": 16 },
+        "pinned": { "type": "boolean" },
+        "muted": { "type": "boolean" },
+        "joinedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["conversationId", "uid", "role", "pinned", "muted", "joinedAt"]
+    },
+    "Message": {
+      "title": "Message",
+      "description": "Chat message in a conversation or community channel.",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "targetId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "targetType": { "type": "string", "enum": ["conversation", "channel"], "maxLength": 16 },
+        "content": { "type": "string", "minLength": 1, "maxLength": 4000 },
+        "replyToId": { "type": "string", "maxLength": 128 },
+        "pinned": { "type": "boolean" },
+        "edited": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "targetId", "targetType", "content", "pinned", "edited", "createdAt", "updatedAt"]
+    },
+    "MessageReaction": {
+      "title": "MessageReaction",
+      "description": "Emoji reaction attached to a message.",
+      "type": "object",
+      "properties": {
+        "messageId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "emoji": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["messageId", "uid", "emoji", "createdAt"]
+    },
+    "MessageAttachment": {
+      "title": "MessageAttachment",
+      "description": "Validated attachment metadata for a message.",
+      "type": "object",
+      "properties": {
+        "messageId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uploaderId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "kind": { "type": "string", "enum": ["image", "video", "document", "gif", "sticker", "voice"], "maxLength": 16 },
+        "fileName": { "type": "string", "maxLength": 255 },
+        "mimeType": { "type": "string", "maxLength": 100 },
+        "sizeBytes": { "type": "number" },
+        "url": { "type": "string", "maxLength": 2048 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["messageId", "uploaderId", "kind", "fileName", "mimeType", "sizeBytes", "url", "createdAt"]
+    },
+    "MessageThread": {
+      "title": "MessageThread",
+      "description": "Thread container spawned from a channel message.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "channelId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "parentMessageId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "channelId", "parentMessageId", "creatorId", "title", "createdAt"]
+    },
+    "Community": {
+      "title": "Community",
+      "description": "Community / Server space on Mastodon.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "slug": { "type": "string", "minLength": 2, "maxLength": 40, "pattern": "^[a-z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 500 },
+        "category": { "type": "string", "maxLength": 40 },
+        "visibility": { "type": "string", "enum": ["public", "private"], "maxLength": 16 },
+        "tagText": { "type": "string", "maxLength": 16 },
+        "tagColor": { "type": "string", "maxLength": 32 },
+        "tagEmojiId": { "type": "string", "maxLength": 128 },
+        "tagEmojiUrl": { "type": "string", "maxLength": 2048 },
+        "tagEmojiName": { "type": "string", "maxLength": 32 },
+        "isVerified": { "type": "boolean" },
+        "autoJoinNewUsers": { "type": "boolean" },
+        "autoJoinedCount": { "type": "number" },
+        "language": { "type": "string", "maxLength": 16 },
+        "iconUrl": { "type": "string", "maxLength": 2048 },
+        "bannerUrl": { "type": "string", "maxLength": 2048 },
+        "welcomeMessage": { "type": "string", "maxLength": 500 },
+        "rulesText": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "slug", "name", "description", "category", "visibility", "language", "createdAt", "updatedAt"]
+    },
+    "CommunityMember": {
+      "title": "CommunityMember",
+      "description": "Membership record inside a community.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "baseRole": { "type": "string", "enum": ["owner", "admin", "moderator", "member", "guest"], "maxLength": 16 },
+        "joinedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "uid", "baseRole", "joinedAt"]
+    },
+    "CommunitySettings": {
+      "title": "CommunitySettings",
+      "description": "Customization and auto-moderation configuration for a community.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "accentColor": { "type": "string", "maxLength": 32 },
+        "themeMode": { "type": "string", "maxLength": 32 },
+        "spamProtection": { "type": "boolean" },
+        "linkFiltering": { "type": "boolean" },
+        "inviteProtection": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "accentColor", "themeMode", "spamProtection", "linkFiltering", "inviteProtection", "updatedAt"]
+    },
+    "CommunityInvite": {
+      "title": "CommunityInvite",
+      "description": "Trackable community invitation code.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "minLength": 4, "maxLength": 32, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "maxUses": { "type": "number" },
+        "uses": { "type": "number" },
+        "revoked": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "creatorId", "code", "maxUses", "uses", "revoked", "createdAt", "updatedAt"]
+    },
+    "CommunityTag": {
+      "title": "CommunityTag",
+      "description": "Free customizable community tag badge.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "color": { "type": "string", "maxLength": 32 },
+        "emojiId": { "type": "string", "maxLength": 128 },
+        "emojiUrl": { "type": "string", "maxLength": 2048 },
+        "emojiName": { "type": "string", "maxLength": 32 },
+        "visiblePublicly": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "creatorId", "label", "color", "visiblePublicly", "createdAt"]
+    },
+    "MemberCommunityTag": {
+      "title": "MemberCommunityTag",
+      "description": "Assigned community tag for a specific community member.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "tagId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "assignedBy": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "uid", "tagId", "assignedBy", "createdAt"]
+    },
+    "Role": {
+      "title": "Role",
+      "description": "Custom or default role inside a community.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "color": { "type": "string", "maxLength": 32 },
+        "icon": { "type": "string", "maxLength": 32 },
+        "iconUrl": { "type": "string", "maxLength": 2048 },
+        "iconMimeType": { "type": "string", "maxLength": 64 },
+        "iconAnimated": { "type": "boolean" },
+        "showRoleIcon": { "type": "boolean" },
+        "iconPriority": { "type": "number" },
+        "description": { "type": "string", "maxLength": 200 },
+        "position": { "type": "number" },
+        "hoist": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "name", "color", "position", "hoist", "createdAt", "updatedAt"]
+    },
+    "RolePermission": {
+      "title": "RolePermission",
+      "description": "Granular permission grant for a community role.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "roleId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "permissionKey": { "type": "string", "maxLength": 64 },
+        "allowed": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "roleId", "permissionKey", "allowed", "updatedAt"]
+    },
+    "MemberRole": {
+      "title": "MemberRole",
+      "description": "Assignment of a role to a member in a community.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "roleId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "assignedBy": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "uid", "roleId", "assignedBy", "createdAt"]
+    },
+    "ChannelCategory": {
+      "title": "ChannelCategory",
+      "description": "Grouping category for channels within a community.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "position": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "name", "position", "createdAt"]
+    },
+    "Channel": {
+      "title": "Channel",
+      "description": "Text, Voice, Announcement, Forum, Media, Private, or Stage channel.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "categoryId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "type": { "type": "string", "enum": ["text", "voice", "announcement", "forum", "media", "private", "stage"], "maxLength": 20 },
+        "description": { "type": "string", "maxLength": 300 },
+        "icon": { "type": "string", "maxLength": 32 },
+        "position": { "type": "number" },
+        "slowModeSeconds": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "name", "type", "position", "slowModeSeconds", "createdAt", "updatedAt"]
+    },
+    "ChannelPermission": {
+      "title": "ChannelPermission",
+      "description": "Role-specific permission override for a channel.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "channelId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "roleId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "allowSend": { "type": "boolean" },
+        "allowView": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "channelId", "roleId", "allowSend", "allowView", "updatedAt"]
+    },
+    "ModerationAction": {
+      "title": "ModerationAction",
+      "description": "Kick, ban, timeout, or warning moderation record.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "moderatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "targetUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "actionType": { "type": "string", "enum": ["kick", "ban", "temp_ban", "unban", "timeout", "unsuspend", "warn", "remove_warn", "delete_msg", "automod", "appeal_approved", "appeal_rejected"], "maxLength": 24 },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "moderatorId", "targetUid", "actionType", "reason", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable audit log entry for moderation and administrative actions.",
+      "type": "object",
+      "properties": {
+        "actorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "scopeId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "event": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorId", "scopeId", "event", "summary", "createdAt"]
+    },
+    "CommunityEvent": {
+      "title": "CommunityEvent",
+      "description": "Scheduled community event with location/online details.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "startsAt": { "type": "string", "maxLength": 64 },
+        "location": { "type": "string", "maxLength": 160 },
+        "status": { "type": "string", "enum": ["scheduled", "live", "completed"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "creatorId", "title", "startsAt", "location", "status", "createdAt", "updatedAt"]
+    },
+    "CommunityPoll": {
+      "title": "CommunityPoll",
+      "description": "Community poll with bounded options.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "question": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "status": { "type": "string", "enum": ["open", "closed"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "creatorId", "question", "status", "createdAt", "updatedAt"]
+    },
+    "CommunityReport": {
+      "title": "CommunityReport",
+      "description": "Safety report submitted for a user, message, or community.",
+      "type": "object",
+      "properties": {
+        "reporterId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "targetType": { "type": "string", "enum": ["user", "message", "community", "emoji", "sticker"], "maxLength": 16 },
+        "targetId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "reason": { "type": "string", "minLength": 3, "maxLength": 500 },
+        "status": { "type": "string", "enum": ["open", "resolved", "dismissed"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reporterId", "targetType", "targetId", "reason", "status", "createdAt", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "User notification entry.",
+      "type": "object",
+      "properties": {
+        "recipientId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "senderId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": { "type": "string", "enum": ["message", "friend_request", "invite", "announcement", "mention", "reply", "reaction", "event", "moderation", "system"], "maxLength": 24 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "body": { "type": "string", "maxLength": 300 },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["recipientId", "senderId", "category", "title", "read", "createdAt", "updatedAt"]
+    },
+    "WebhookConfig": {
+      "title": "WebhookConfig",
+      "description": "Community webhook metadata (secret token stored server-side only, never exposed in public document).",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "channelId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "channelId", "creatorId", "name", "active", "createdAt", "updatedAt"]
+    },
+    "BotAccount": {
+      "title": "BotAccount",
+      "description": "Extensible bot integration metadata without private token exposure.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 48 },
+        "prefix": { "type": "string", "minLength": 1, "maxLength": 8 },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "ownerId", "name", "prefix", "active", "createdAt", "updatedAt"]
+    },
+    "SavedMessage": {
+      "title": "SavedMessage",
+      "description": "Personal bookmarked message or note saved by a user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "note": { "type": "string", "minLength": 1, "maxLength": 4000 },
+        "sourceLabel": { "type": "string", "maxLength": 120 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "note", "createdAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Trusted platform administrator marker document.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "grantedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "grantedAt"]
+    },
+    "GlobalEmoji": {
+      "title": "GlobalEmoji",
+      "description": "Custom static or animated emoji usable globally or within a community.",
+      "type": "object",
+      "properties": {
+        "shortcode": { "type": "string", "minLength": 4, "maxLength": 34, "pattern": "^:[a-z0-9_\\-]+:$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 32, "pattern": "^[a-z0-9_\\-]+$" },
+        "imageUrl": { "type": "string", "minLength": 1, "maxLength": 2048 },
+        "mimeType": { "type": "string", "maxLength": 64 },
+        "animated": { "type": "boolean" },
+        "category": { "type": "string", "maxLength": 32 },
+        "scope": { "type": "string", "enum": ["global", "server"], "maxLength": 16 },
+        "communityId": { "type": "string", "maxLength": 128 },
+        "uploaderId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uploaderUsername": { "type": "string", "minLength": 2, "maxLength": 32 },
+        "status": { "type": "string", "enum": ["approved", "pending", "rejected"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["shortcode", "name", "imageUrl", "mimeType", "animated", "category", "scope", "uploaderId", "uploaderUsername", "status", "createdAt", "updatedAt"]
+    },
+    "StickerPack": {
+      "title": "StickerPack",
+      "description": "Custom sticker pack grouping global or server stickers.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 64 },
+        "description": { "type": "string", "maxLength": 300 },
+        "scope": { "type": "string", "enum": ["global", "server"], "maxLength": 16 },
+        "communityId": { "type": "string", "maxLength": 128 },
+        "creatorId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "creatorUsername": { "type": "string", "minLength": 2, "maxLength": 32 },
+        "status": { "type": "string", "enum": ["approved", "pending", "rejected"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "description", "scope", "creatorId", "creatorUsername", "status", "createdAt", "updatedAt"]
+    },
+    "GlobalSticker": {
+      "title": "GlobalSticker",
+      "description": "Custom static or animated sticker available globally or per community.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 48 },
+        "description": { "type": "string", "maxLength": 300 },
+        "imageUrl": { "type": "string", "minLength": 1, "maxLength": 2048 },
+        "mimeType": { "type": "string", "maxLength": 64 },
+        "animated": { "type": "boolean" },
+        "category": { "type": "string", "maxLength": 32 },
+        "scope": { "type": "string", "enum": ["global", "server"], "maxLength": 16 },
+        "communityId": { "type": "string", "maxLength": 128 },
+        "packId": { "type": "string", "maxLength": 128 },
+        "uploaderId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uploaderUsername": { "type": "string", "minLength": 2, "maxLength": 32 },
+        "status": { "type": "string", "enum": ["approved", "pending", "rejected"], "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "description", "imageUrl", "mimeType", "animated", "category", "scope", "uploaderId", "uploaderUsername", "status", "createdAt", "updatedAt"]
+    },
+    "ModerationAppeal": {
+      "title": "ModerationAppeal",
+      "description": "Member appeal for a community ban or suspension.",
+      "type": "object",
+      "properties": {
+        "communityId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "appellantUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "actionType": { "type": "string", "enum": ["ban", "temp_ban", "timeout"], "maxLength": 16 },
+        "statement": { "type": "string", "minLength": 5, "maxLength": 1000 },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"], "maxLength": 16 },
+        "reviewNote": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["communityId", "appellantUid", "actionType", "statement", "status", "createdAt", "updatedAt"]
+    },
+    "UserTagEmoji": {
+      "title": "UserTagEmoji",
+      "description": "Personal custom uploaded image emoji usable inside Server Tags.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "imageUrl": { "type": "string", "minLength": 1, "maxLength": 2048 },
+        "storagePath": { "type": "string", "maxLength": 512 },
+        "mimeType": { "type": "string", "maxLength": 64 },
+        "animated": { "type": "boolean" },
+        "sizeBytes": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "name", "imageUrl", "mimeType", "animated", "sizeBytes", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminUid}": { "schema": "AdminRecord", "description": "Trusted platform administrators." },
+    "/users/{userId}": { "schema": "UserAccount", "description": "Core non-PII user account metadata." },
+    "/users/{userId}/private/{docId}": { "schema": "UserPrivateInfo", "description": "Isolated PII user info." },
+    "/user_profiles/{userId}": { "schema": "UserProfile", "description": "Customizable public user profiles." },
+    "/user_tag_emojis/{emojiId}": { "schema": "UserTagEmoji", "description": "Personal uploaded Server Tag image emojis." },
+    "/user_sessions/{sessionId}": { "schema": "UserSession", "description": "Active device sessions per user." },
+    "/friend_requests/{requestId}": { "schema": "FriendRequest", "description": "Friend request workflow documents." },
+    "/friendships/{friendshipId}": { "schema": "Friendship", "description": "Confirmed user friendships." },
+    "/blocked_users/{blockId}": { "schema": "BlockedUser", "description": "Blocked user records." },
+    "/conversations/{conversationId}": { "schema": "Conversation", "description": "1-on-1 and Group DM conversations." },
+    "/conversations/{conversationId}/conversation_members/{memberUid}": { "schema": "ConversationMember", "description": "Members of a conversation." },
+    "/messages/{messageId}": { "schema": "Message", "description": "Messages across channels and DMs." },
+    "/messages/{messageId}/message_reactions/{reactionId}": { "schema": "MessageReaction", "description": "Emoji reactions on a message." },
+    "/messages/{messageId}/message_attachments/{attachmentId}": { "schema": "MessageAttachment", "description": "Validated attachments on a message." },
+    "/communities/{communityId}": { "schema": "Community", "description": "Communities (servers) on Mastodon." },
+    "/communities/{communityId}/community_members/{memberUid}": { "schema": "CommunityMember", "description": "Community membership records." },
+    "/communities/{communityId}/community_settings/{settingId}": { "schema": "CommunitySettings", "description": "Community settings and safety toggles." },
+    "/communities/{communityId}/community_invites/{inviteCode}": { "schema": "CommunityInvite", "description": "Community invitation codes." },
+    "/communities/{communityId}/community_tags/{tagId}": { "schema": "CommunityTag", "description": "Community tags." },
+    "/communities/{communityId}/member_community_tags/{assignmentId}": { "schema": "MemberCommunityTag", "description": "Assigned tags per member." },
+    "/communities/{communityId}/roles/{roleId}": { "schema": "Role", "description": "Community roles." },
+    "/communities/{communityId}/role_permissions/{permId}": { "schema": "RolePermission", "description": "Granular role permissions." },
+    "/communities/{communityId}/member_roles/{assignmentId}": { "schema": "MemberRole", "description": "Member role assignments." },
+    "/communities/{communityId}/channel_categories/{categoryId}": { "schema": "ChannelCategory", "description": "Channel categories." },
+    "/communities/{communityId}/channels/{channelId}": { "schema": "Channel", "description": "Channels within a community." },
+    "/communities/{communityId}/channel_permissions/{overrideId}": { "schema": "ChannelPermission", "description": "Channel permission overrides." },
+    "/communities/{communityId}/message_threads/{threadId}": { "schema": "MessageThread", "description": "Message threads within a community." },
+    "/communities/{communityId}/moderation_actions/{actionId}": { "schema": "ModerationAction", "description": "Moderation actions taken in a community." },
+    "/communities/{communityId}/moderation_appeals/{appealId}": { "schema": "ModerationAppeal", "description": "Member appeals for community bans or suspensions." },
+    "/communities/{communityId}/community_events/{eventId}": { "schema": "CommunityEvent", "description": "Scheduled community events." },
+    "/communities/{communityId}/community_polls/{pollId}": { "schema": "CommunityPoll", "description": "Community polls." },
+    "/communities/{communityId}/webhooks/{webhookId}": { "schema": "WebhookConfig", "description": "Community webhook metadata." },
+    "/communities/{communityId}/bot_accounts/{botId}": { "schema": "BotAccount", "description": "Community bot accounts." },
+    "/global_emojis/{emojiId}": { "schema": "GlobalEmoji", "description": "Global and server custom emojis." },
+    "/sticker_packs/{packId}": { "schema": "StickerPack", "description": "Global and server custom sticker packs." },
+    "/global_stickers/{stickerId}": { "schema": "GlobalSticker", "description": "Global and server custom stickers." },
+    "/audit_logs/{logId}": { "schema": "AuditLog", "description": "Immutable security and moderation audit logs." },
+    "/community_reports/{reportId}": { "schema": "CommunityReport", "description": "User, message, community, emoji, and sticker safety reports." },
+    "/notifications/{notificationId}": { "schema": "Notification", "description": "User notifications." },
+    "/saved_messages/{savedId}": { "schema": "SavedMessage", "description": "Personal saved messages." }
+  }
+}

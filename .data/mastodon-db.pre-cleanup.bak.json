@@ -1,0 +1,3246 @@
+{
+  "users": {
+    "u_demo_explorer": {
+      "uid": "u_demo_explorer",
+      "email": "demo@mastodon.app",
+      "recoveryEmail": "recovery@mastodon.app",
+      "username": "mastodon_explorer",
+      "displayName": "Alex Vance",
+      "bio": "Designing translucent interfaces & real-time communities on Mastodon ✨ [Demo Account]",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "status": "online",
+      "customActivity": "Exploring Liquid Glass UI",
+      "emailVerified": true,
+      "twoFactorEnabled": false,
+      "isPlatformAdmin": true,
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "displayFont": "Sakura",
+      "nameEffect": "Prism",
+      "accentColor": "#FF6900",
+      "profileGradient": "linear-gradient(135deg, #FF6900 0%, #FFB347 100%)",
+      "profileTheme": "glass-orange",
+      "namePlate": "Liquid Sunset",
+      "avatarDecoration": "Liquid Halo",
+      "bannerDecoration": "Glass Waves",
+      "communityTagText": "CORE",
+      "communityTagColor": "#FF6900",
+      "privacy": {
+        "profileVisibility": "public",
+        "showOnlineStatus": true,
+        "messagePermission": "everyone",
+        "friendRequestPermission": "everyone"
+      },
+      "notificationPrefs": {
+        "messages": true,
+        "communities": true,
+        "mentions": true,
+        "events": true,
+        "pushEnabled": true,
+        "soundEnabled": true
+      },
+      "chatPrefs": {
+        "bubbleStyle": "glass",
+        "chatBackground": "clean",
+        "accentColor": "#FF6900"
+      },
+      "mediaPrefs": {
+        "favouriteEmojis": [],
+        "recentEmojis": [],
+        "favouriteStickers": [],
+        "recentStickers": [],
+        "favouriteGifs": [],
+        "recentGifs": []
+      }
+    },
+    "u_elena": {
+      "uid": "u_elena",
+      "email": "elena@demo.mastodon.app",
+      "username": "elena.ui",
+      "displayName": "Elena Rostova",
+      "bio": "Design Systems Architect · Typography & Frosted Optics 🌸 [Demo Profile]",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "status": "online",
+      "customActivity": "Refining iOS 27 Glass Tokens",
+      "emailVerified": true,
+      "twoFactorEnabled": true,
+      "isPlatformAdmin": false,
+      "createdAt": "2026-08-19T09:30:00.000Z",
+      "displayFont": "Sakura",
+      "nameEffect": "Prism",
+      "accentColor": "#FF6900",
+      "profileGradient": "linear-gradient(135deg, #FF6900 0%, #EC4899 100%)",
+      "profileTheme": "light",
+      "namePlate": "Sakura Mist",
+      "avatarDecoration": "Sakura Petals",
+      "bannerDecoration": "Blossom Drift",
+      "communityTagText": "DESIGN",
+      "communityTagColor": "#EC4899",
+      "privacy": {
+        "profileVisibility": "public",
+        "showOnlineStatus": true,
+        "messagePermission": "everyone",
+        "friendRequestPermission": "everyone"
+      },
+      "notificationPrefs": {
+        "messages": true,
+        "communities": true,
+        "mentions": true,
+        "events": true,
+        "pushEnabled": true,
+        "soundEnabled": true
+      },
+      "chatPrefs": {
+        "bubbleStyle": "glass",
+        "chatBackground": "clean",
+        "accentColor": "#FF6900"
+      },
+      "mediaPrefs": {
+        "favouriteEmojis": [],
+        "recentEmojis": [],
+        "favouriteStickers": [],
+        "recentStickers": [],
+        "favouriteGifs": [],
+        "recentGifs": []
+      }
+    },
+    "u_marcus": {
+      "uid": "u_marcus",
+      "email": "marcus@demo.mastodon.app",
+      "username": "marcus_rtc",
+      "displayName": "Marcus Chen",
+      "bio": "WebRTC & Low-Latency Audio Engineer · Open Web Advocate 🎧 [Demo Profile]",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "status": "idle",
+      "customActivity": "Testing Opus 48kHz Voice Rooms",
+      "emailVerified": true,
+      "twoFactorEnabled": true,
+      "isPlatformAdmin": false,
+      "createdAt": "2026-07-04T16:15:00.000Z",
+      "displayFont": "Mainframe",
+      "nameEffect": "Neon",
+      "accentColor": "#0EA5E9",
+      "profileGradient": "linear-gradient(135deg, #0EA5E9 0%, #FF6900 100%)",
+      "profileTheme": "obsidian",
+      "namePlate": "Cyber Grid",
+      "avatarDecoration": "Amber Orbit",
+      "bannerDecoration": "Scanlines",
+      "communityTagText": "OSS",
+      "communityTagColor": "#0EA5E9",
+      "privacy": {
+        "profileVisibility": "public",
+        "showOnlineStatus": true,
+        "messagePermission": "everyone",
+        "friendRequestPermission": "everyone"
+      },
+      "notificationPrefs": {
+        "messages": true,
+        "communities": true,
+        "mentions": true,
+        "events": true,
+        "pushEnabled": true,
+        "soundEnabled": true
+      },
+      "chatPrefs": {
+        "bubbleStyle": "modern",
+        "chatBackground": "obsidian-grid",
+        "accentColor": "#0EA5E9"
+      },
+      "mediaPrefs": {
+        "favouriteEmojis": [],
+        "recentEmojis": [],
+        "favouriteStickers": [],
+        "recentStickers": [],
+        "favouriteGifs": [],
+        "recentGifs": []
+      }
+    },
+    "u_hana": {
+      "uid": "u_hana",
+      "email": "hana@demo.mastodon.app",
+      "username": "hana.pixel",
+      "displayName": "Hana Takahashi",
+      "bio": "8-Bit Composer & Modular Synth Enthusiast 🎹 [Demo Profile]",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "status": "dnd",
+      "customActivity": "Recording modular synth stems",
+      "emailVerified": true,
+      "twoFactorEnabled": false,
+      "isPlatformAdmin": false,
+      "createdAt": "2026-10-01T11:45:00.000Z",
+      "displayFont": "8Bit",
+      "nameEffect": "Gummy",
+      "accentColor": "#F59E0B",
+      "profileGradient": "linear-gradient(135deg, #F59E0B 0%, #EF4444 100%)",
+      "profileTheme": "dark",
+      "namePlate": "Solar Flare",
+      "avatarDecoration": "Pixel Frame",
+      "bannerDecoration": "Solar Rays",
+      "communityTagText": "SYNTH",
+      "communityTagColor": "#F59E0B",
+      "privacy": {
+        "profileVisibility": "public",
+        "showOnlineStatus": true,
+        "messagePermission": "everyone",
+        "friendRequestPermission": "everyone"
+      },
+      "notificationPrefs": {
+        "messages": true,
+        "communities": true,
+        "mentions": true,
+        "events": true,
+        "pushEnabled": true,
+        "soundEnabled": true
+      },
+      "chatPrefs": {
+        "bubbleStyle": "glass",
+        "chatBackground": "warm-glow",
+        "accentColor": "#F59E0B"
+      },
+      "mediaPrefs": {
+        "favouriteEmojis": [],
+        "recentEmojis": [],
+        "favouriteStickers": [],
+        "recentStickers": [],
+        "favouriteGifs": [],
+        "recentGifs": []
+      }
+    },
+    "u_4e8b47755205": {
+      "uid": "u_4e8b47755205",
+      "email": "hare_7146@mastodon.test",
+      "recoveryEmail": "",
+      "username": "hare_7146",
+      "displayName": "Aria Solaris",
+      "bio": "Hey there! I just joined Mastodon ✨",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "status": "offline",
+      "customActivity": "",
+      "emailVerified": false,
+      "twoFactorEnabled": false,
+      "isPlatformAdmin": false,
+      "createdAt": "2026-11-01T15:32:33.179Z",
+      "displayFont": "GG SANS",
+      "nameEffect": "Solid",
+      "accentColor": "#FF6900",
+      "profileGradient": "linear-gradient(135deg, #FF6900 0%, #FFB067 100%)",
+      "profileTheme": "light",
+      "namePlate": "None",
+      "avatarDecoration": "None",
+      "bannerDecoration": "None",
+      "communityTagText": "CORE",
+      "communityTagColor": "#FF6900",
+      "privacy": {
+        "profileVisibility": "public",
+        "showOnlineStatus": true,
+        "messagePermission": "everyone",
+        "friendRequestPermission": "everyone"
+      },
+      "notificationPrefs": {
+        "messages": true,
+        "communities": true,
+        "mentions": true,
+        "events": true,
+        "pushEnabled": true,
+        "soundEnabled": true
+      },
+      "chatPrefs": {
+        "bubbleStyle": "glass",
+        "chatBackground": "clean",
+        "accentColor": "#FF6900"
+      },
+      "mediaPrefs": {
+        "favouriteEmojis": [],
+        "recentEmojis": [],
+        "favouriteStickers": [],
+        "recentStickers": [],
+        "favouriteGifs": [],
+        "recentGifs": []
+      }
+    },
+    "u_21819e595efa": {
+      "uid": "u_21819e595efa",
+      "email": "masto_7372@mastodon.test",
+      "recoveryEmail": "",
+      "username": "masto_7372",
+      "displayName": "Nova Glass",
+      "bio": "Hey there! I just joined Mastodon ✨",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "status": "offline",
+      "customActivity": "",
+      "emailVerified": false,
+      "twoFactorEnabled": false,
+      "isPlatformAdmin": false,
+      "createdAt": "2026-11-01T15:36:20.869Z",
+      "displayFont": "GG SANS",
+      "nameEffect": "Solid",
+      "accentColor": "#FF6900",
+      "profileGradient": "linear-gradient(135deg, #FF6900 0%, #FFB067 100%)",
+      "profileTheme": "light",
+      "namePlate": "None",
+      "avatarDecoration": "None",
+      "bannerDecoration": "None",
+      "communityTagText": "CORE",
+      "communityTagColor": "#FF6900",
+      "privacy": {
+        "profileVisibility": "public",
+        "showOnlineStatus": true,
+        "messagePermission": "everyone",
+        "friendRequestPermission": "everyone"
+      },
+      "notificationPrefs": {
+        "messages": true,
+        "communities": true,
+        "mentions": true,
+        "events": true,
+        "pushEnabled": true,
+        "soundEnabled": true
+      },
+      "chatPrefs": {
+        "bubbleStyle": "glass",
+        "chatBackground": "clean",
+        "accentColor": "#FF6900"
+      },
+      "mediaPrefs": {
+        "favouriteEmojis": [],
+        "recentEmojis": [],
+        "favouriteStickers": [],
+        "recentStickers": [],
+        "favouriteGifs": [],
+        "recentGifs": []
+      }
+    }
+  },
+  "secrets": {
+    "u_demo_explorer": {
+      "uid": "u_demo_explorer",
+      "email": "demo@mastodon.app",
+      "passwordSalt": "f21d2f9caf7b4f627d16a9ec7ed3dd0f",
+      "passwordHash": "144da7d53151d955d47bccb25cfb485d9499536eea8451e06ee2e8242536def3d1a8f6ca91ee6a121866e0e1db803022e6b5f65b852b681069a581dd50a15354",
+      "twoFactorSecret": "MASTO-2FA-7741",
+      "verificationCode": "104928"
+    },
+    "u_elena": {
+      "uid": "u_elena",
+      "email": "elena@demo.mastodon.app",
+      "passwordSalt": "f21d2f9caf7b4f627d16a9ec7ed3dd0f",
+      "passwordHash": "144da7d53151d955d47bccb25cfb485d9499536eea8451e06ee2e8242536def3d1a8f6ca91ee6a121866e0e1db803022e6b5f65b852b681069a581dd50a15354",
+      "twoFactorSecret": "MASTO-2FA-8821",
+      "verificationCode": "882910"
+    },
+    "u_marcus": {
+      "uid": "u_marcus",
+      "email": "marcus@demo.mastodon.app",
+      "passwordSalt": "f21d2f9caf7b4f627d16a9ec7ed3dd0f",
+      "passwordHash": "144da7d53151d955d47bccb25cfb485d9499536eea8451e06ee2e8242536def3d1a8f6ca91ee6a121866e0e1db803022e6b5f65b852b681069a581dd50a15354",
+      "twoFactorSecret": "MASTO-2FA-9910",
+      "verificationCode": "991023"
+    },
+    "u_hana": {
+      "uid": "u_hana",
+      "email": "hana@demo.mastodon.app",
+      "passwordSalt": "f21d2f9caf7b4f627d16a9ec7ed3dd0f",
+      "passwordHash": "144da7d53151d955d47bccb25cfb485d9499536eea8451e06ee2e8242536def3d1a8f6ca91ee6a121866e0e1db803022e6b5f65b852b681069a581dd50a15354",
+      "twoFactorSecret": "MASTO-2FA-3319",
+      "verificationCode": "331944"
+    },
+    "u_4e8b47755205": {
+      "uid": "u_4e8b47755205",
+      "email": "hare_7146@mastodon.test",
+      "passwordSalt": "c958f3701dfde6a921511d3d3b9af7b3",
+      "passwordHash": "e1d7a1ddf6c37e6c2ec99dc880dd45d36a238548da56b8498288da4837661528f39dde741c80f85180763b8868e4634d11a588db582a10792a01eb66d56d9ba0",
+      "twoFactorSecret": "MASTO-2FA-3567",
+      "verificationCode": "245869"
+    },
+    "u_21819e595efa": {
+      "uid": "u_21819e595efa",
+      "email": "masto_7372@mastodon.test",
+      "passwordSalt": "4ff7bef892903168f2452b84f3c88897",
+      "passwordHash": "6ae5d2f991e3eb393065b5d29ec5d5b531bc01686904f4db31ee20e6820bcd698fe27e4cd8dcabb1879b6eeb8979ed41e3c82e55a6e87e34e876a4d6eceab58c",
+      "twoFactorSecret": "MASTO-2FA-3939",
+      "verificationCode": "218178"
+    }
+  },
+  "sessions": {
+    "sess_0d388c201b9b": {
+      "id": "sess_0d388c201b9b",
+      "uid": "u_4e8b47755205",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "ipSummary": "127.0.0.1",
+      "createdAt": "2026-11-01T15:32:33.249Z",
+      "lastActiveAt": "2026-11-01T15:32:40.327Z",
+      "tokenHash": "9493a85028f963dc1561ecbedb031d0fcde2cc8add52100f517124132d2713ef"
+    },
+    "sess_35c2c7c49435": {
+      "id": "sess_35c2c7c49435",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "ipSummary": "127.0.0.1",
+      "createdAt": "2026-11-01T15:33:06.685Z",
+      "lastActiveAt": "2026-11-01T15:33:13.830Z",
+      "tokenHash": "b111fe42392420e128e722008d8872e3e9209bec197e1edf938ad6a8f78d2bfa"
+    },
+    "sess_062af7087179": {
+      "id": "sess_062af7087179",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "ipSummary": "127.0.0.1",
+      "createdAt": "2026-11-01T15:36:30.644Z",
+      "lastActiveAt": "2026-11-01T15:36:30.760Z",
+      "tokenHash": "02a158db5e5cca4bcf7f15b26e3f812d4963ab86bf3b034968b44d82d5f1bbfd"
+    },
+    "sess_33c2f4fe661a": {
+      "id": "sess_33c2f4fe661a",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "ipSummary": "127.0.0.1",
+      "createdAt": "2026-11-01T17:32:29.278Z",
+      "lastActiveAt": "2026-11-01T17:32:36.022Z",
+      "tokenHash": "f8174e6705ef0fae0bcec2a28c9cd896940f5f84fec52886cb8be33b6aaf157d"
+    },
+    "sess_09f9e8ac1226": {
+      "id": "sess_09f9e8ac1226",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "ipSummary": "127.0.0.1",
+      "createdAt": "2026-11-02T04:15:44.517Z",
+      "lastActiveAt": "2026-11-02T04:15:44.523Z",
+      "tokenHash": "c00c9bc21d2bd2d7320a69e121bae85e7535a31cced56967324983cb67adac6a"
+    }
+  },
+  "loginHistory": [
+    {
+      "id": "lh_f8a423beb2ce",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "method": "password",
+      "timestamp": "2026-11-02T04:15:44.517Z",
+      "success": true
+    },
+    {
+      "id": "lh_5d3ee039c3a2",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "method": "password",
+      "timestamp": "2026-11-01T17:32:29.278Z",
+      "success": true
+    },
+    {
+      "id": "lh_bc7ef083db4d",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "method": "password",
+      "timestamp": "2026-11-01T15:36:30.644Z",
+      "success": true
+    },
+    {
+      "id": "lh_6035bed5f9c1",
+      "uid": "u_21819e595efa",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "method": "password",
+      "timestamp": "2026-11-01T15:36:20.933Z",
+      "success": true
+    },
+    {
+      "id": "lh_e1429712d77c",
+      "uid": "u_demo_explorer",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "method": "password",
+      "timestamp": "2026-11-01T15:33:06.685Z",
+      "success": true
+    },
+    {
+      "id": "lh_506c0ab6f005",
+      "uid": "u_4e8b47755205",
+      "deviceName": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) H",
+      "platform": "Desktop Browser",
+      "method": "password",
+      "timestamp": "2026-11-01T15:32:33.249Z",
+      "success": true
+    },
+    {
+      "id": "lh_seed_1",
+      "uid": "u_demo_explorer",
+      "deviceName": "Desktop Browser · Mastodon Web",
+      "platform": "Web / Cross-Platform",
+      "method": "password",
+      "timestamp": "2026-11-01T14:00:00.000Z",
+      "success": true
+    }
+  ],
+  "friendships": {
+    "u_demo_explorer": [
+      "u_elena",
+      "u_marcus"
+    ],
+    "u_elena": [
+      "u_demo_explorer",
+      "u_hana"
+    ],
+    "u_marcus": [
+      "u_demo_explorer"
+    ],
+    "u_hana": [
+      "u_elena"
+    ]
+  },
+  "friendRequests": [
+    {
+      "id": "fr_seed_1",
+      "fromUid": "u_hana",
+      "toUid": "u_demo_explorer",
+      "status": "pending",
+      "createdAt": "2026-11-01T14:10:00.000Z"
+    }
+  ],
+  "blockedUsers": {},
+  "conversations": [
+    {
+      "id": "conv_b2c2db0810e2",
+      "type": "dm",
+      "name": "Elena Rostova",
+      "description": "Direct Message",
+      "iconUrl": "",
+      "ownerId": "u_elena",
+      "memberIds": [
+        "u_21819e595efa",
+        "u_elena"
+      ],
+      "adminIds": [
+        "u_21819e595efa",
+        "u_elena"
+      ],
+      "pinnedBy": [],
+      "mutedBy": [],
+      "unreadCountBy": {
+        "u_21819e595efa": 1,
+        "u_elena": 0
+      },
+      "lastMessageAt": "2026-11-01T15:36:20.869Z",
+      "lastMessagePreview": "Welcome to Mastodon, @masto_7372! All fonts, effects, and voice rooms are 100% free.",
+      "isDemo": true
+    },
+    {
+      "id": "conv_cb14feb9696b",
+      "type": "dm",
+      "name": "Elena Rostova",
+      "description": "Direct Message",
+      "iconUrl": "",
+      "ownerId": "u_elena",
+      "memberIds": [
+        "u_4e8b47755205",
+        "u_elena"
+      ],
+      "adminIds": [
+        "u_4e8b47755205",
+        "u_elena"
+      ],
+      "pinnedBy": [],
+      "mutedBy": [],
+      "unreadCountBy": {
+        "u_4e8b47755205": 1,
+        "u_elena": 0
+      },
+      "lastMessageAt": "2026-11-01T15:32:33.179Z",
+      "lastMessagePreview": "Welcome to Mastodon, @hare_7146! All fonts, effects, and voice rooms are 100% free.",
+      "isDemo": true
+    },
+    {
+      "id": "conv_demo_elena",
+      "type": "dm",
+      "name": "Elena Rostova",
+      "description": "Direct Message",
+      "iconUrl": "",
+      "ownerId": "u_elena",
+      "memberIds": [
+        "u_demo_explorer",
+        "u_elena"
+      ],
+      "adminIds": [
+        "u_demo_explorer",
+        "u_elena"
+      ],
+      "pinnedBy": [
+        "u_demo_explorer"
+      ],
+      "mutedBy": [],
+      "unreadCountBy": {
+        "u_demo_explorer": 1,
+        "u_elena": 0
+      },
+      "lastMessageAt": "2026-11-01T14:20:00.000Z",
+      "lastMessagePreview": "Try customizing your Name Effect to Prism or Neon in Profile — completely free!",
+      "isDemo": true
+    },
+    {
+      "id": "conv_group_design",
+      "type": "group",
+      "name": "Liquid Glass Sprint Crew",
+      "description": "Demo group chat for UI tokens, WebRTC tests, and launch sync.",
+      "iconUrl": "",
+      "ownerId": "u_demo_explorer",
+      "memberIds": [
+        "u_demo_explorer",
+        "u_elena",
+        "u_marcus",
+        "u_hana"
+      ],
+      "adminIds": [
+        "u_demo_explorer",
+        "u_elena"
+      ],
+      "pinnedBy": [],
+      "mutedBy": [],
+      "unreadCountBy": {
+        "u_demo_explorer": 0,
+        "u_elena": 0,
+        "u_marcus": 0,
+        "u_hana": 0
+      },
+      "lastMessageAt": "2026-11-01T14:25:00.000Z",
+      "lastMessagePreview": "Marcus: WebRTC screen share & audio meters are live in Studio Voice Room.",
+      "isDemo": true
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_seed_1",
+      "authorId": "u_elena",
+      "targetId": "ch_ll_welcome",
+      "targetType": "channel",
+      "communityId": "comm_liquid_lab",
+      "content": "Welcome to **Mastodon**! Every community tag, custom display font, animated avatar, and HD screen-share room is free for everyone—zero artificial paywalls. [Demo Seed Message]",
+      "pinned": true,
+      "edited": false,
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "userIds": [
+            "u_demo_explorer",
+            "u_marcus"
+          ]
+        },
+        {
+          "emoji": "✨",
+          "userIds": [
+            "u_hana"
+          ]
+        }
+      ],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_elena",
+        "u_demo_explorer",
+        "u_marcus",
+        "u_hana"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T13:50:00.000Z",
+      "updatedAt": "2026-11-01T13:50:00.000Z"
+    },
+    {
+      "id": "msg_seed_2",
+      "authorId": "u_elena",
+      "targetId": "ch_ll_general",
+      "targetType": "channel",
+      "communityId": "comm_liquid_lab",
+      "content": "Hey @mastodon_explorer! We just enabled all 10 Display Name Fonts (`GG SANS`, `Sakura`, `8Bit`, `Vampyre`, `Mainframe`, and more) plus free Community Tags.",
+      "pinned": true,
+      "edited": false,
+      "reactions": [
+        {
+          "emoji": "🧡",
+          "userIds": [
+            "u_demo_explorer"
+          ]
+        }
+      ],
+      "attachments": [],
+      "mentions": [
+        "mastodon_explorer"
+      ],
+      "readBy": [
+        "u_elena",
+        "u_demo_explorer"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T14:05:00.000Z",
+      "updatedAt": "2026-11-01T14:05:00.000Z"
+    },
+    {
+      "id": "msg_seed_3",
+      "authorId": "u_marcus",
+      "targetId": "ch_ll_general",
+      "targetType": "channel",
+      "communityId": "comm_liquid_lab",
+      "content": "Tip: Type `/help` or `/roll` in any channel to test the built-in @MastoBot integration, or click **Studio Voice Room** in the sidebar to start a real WebRTC voice/video/screen-share session.",
+      "replyToId": "msg_seed_2",
+      "pinned": false,
+      "edited": false,
+      "reactions": [
+        {
+          "emoji": "🚀",
+          "userIds": [
+            "u_elena",
+            "u_hana"
+          ]
+        }
+      ],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_marcus",
+        "u_elena"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T14:12:00.000Z",
+      "updatedAt": "2026-11-01T14:12:00.000Z"
+    },
+    {
+      "id": "msg_seed_dm_1",
+      "authorId": "u_elena",
+      "targetId": "conv_demo_elena",
+      "targetType": "conversation",
+      "content": "Try customizing your Name Effect to Prism or Neon in Profile — completely free!",
+      "pinned": false,
+      "edited": false,
+      "reactions": [],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_elena"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T14:20:00.000Z",
+      "updatedAt": "2026-11-01T14:20:00.000Z"
+    },
+    {
+      "id": "msg_seed_grp_1",
+      "authorId": "u_marcus",
+      "targetId": "conv_group_design",
+      "targetType": "conversation",
+      "content": "WebRTC screen share & audio meters are live in Studio Voice Room.",
+      "pinned": false,
+      "edited": false,
+      "reactions": [
+        {
+          "emoji": "🎧",
+          "userIds": [
+            "u_hana"
+          ]
+        }
+      ],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_marcus",
+        "u_demo_explorer"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T14:25:00.000Z",
+      "updatedAt": "2026-11-01T14:25:00.000Z"
+    },
+    {
+      "id": "msg_seed_oss_1",
+      "authorId": "u_marcus",
+      "targetId": "ch_oss_general",
+      "targetType": "channel",
+      "communityId": "comm_oss_builders",
+      "content": "Shipped P2P ICE candidate trickle + automatic reconnect over `/ws` today.",
+      "pinned": false,
+      "edited": false,
+      "reactions": [
+        {
+          "emoji": "⚡",
+          "userIds": [
+            "u_demo_explorer"
+          ]
+        }
+      ],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_marcus"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T14:18:00.000Z",
+      "updatedAt": "2026-11-01T14:18:00.000Z"
+    },
+    {
+      "id": "msg_b4201d279856",
+      "authorId": "u_elena",
+      "targetId": "conv_cb14feb9696b",
+      "targetType": "conversation",
+      "content": "Welcome to Mastodon, @hare_7146! Your verification code is **245869** (you can verify anytime in Settings → Account).",
+      "pinned": false,
+      "edited": false,
+      "reactions": [],
+      "attachments": [],
+      "mentions": [
+        "hare_7146"
+      ],
+      "readBy": [
+        "u_elena"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T15:32:33.179Z",
+      "updatedAt": "2026-11-01T15:32:33.179Z"
+    },
+    {
+      "id": "msg_8eb814f3a152",
+      "authorId": "u_elena",
+      "targetId": "conv_b2c2db0810e2",
+      "targetType": "conversation",
+      "content": "Welcome to Mastodon, @masto_7372! Your verification code is **218178** (you can verify anytime in Settings → Account).",
+      "pinned": false,
+      "edited": false,
+      "reactions": [],
+      "attachments": [],
+      "mentions": [
+        "masto_7372"
+      ],
+      "readBy": [
+        "u_elena"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T15:36:20.869Z",
+      "updatedAt": "2026-11-01T15:36:20.869Z"
+    },
+    {
+      "id": "msg_3512131110c4",
+      "authorId": "u_21819e595efa",
+      "targetId": "ch_ll_general",
+      "targetType": "channel",
+      "communityId": "comm_liquid_lab",
+      "content": "/ping",
+      "pinned": false,
+      "edited": false,
+      "reactions": [],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_21819e595efa"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T15:36:21.288Z",
+      "updatedAt": "2026-11-01T15:36:21.288Z"
+    },
+    {
+      "id": "msg_48b68c58122d",
+      "authorId": "u_elena",
+      "targetId": "ch_ll_general",
+      "targetType": "channel",
+      "communityId": "comm_liquid_lab",
+      "content": "Pong! Real-time WebSocket relay active (3:36:21 PM).",
+      "pinned": false,
+      "edited": false,
+      "reactions": [],
+      "attachments": [],
+      "mentions": [
+        "masto_7372"
+      ],
+      "readBy": [],
+      "delivered": true,
+      "isBot": true,
+      "botName": "MastoBot",
+      "createdAt": "2026-11-01T15:36:21.307Z",
+      "updatedAt": "2026-11-01T15:36:21.307Z"
+    },
+    {
+      "id": "msg_bda09baf6cac",
+      "clientTempId": "temp_1793554355986_wb2qa8",
+      "authorId": "u_demo_explorer",
+      "targetId": "ch_ll_general",
+      "targetType": "channel",
+      "communityId": "comm_liquid_lab",
+      "content": ":mastodon_spark: Live optimistic custom emoji check!",
+      "pinned": false,
+      "edited": false,
+      "reactions": [],
+      "attachments": [],
+      "mentions": [],
+      "readBy": [
+        "u_demo_explorer"
+      ],
+      "delivered": true,
+      "createdAt": "2026-11-01T17:32:36.024Z",
+      "updatedAt": "2026-11-01T17:32:36.024Z"
+    }
+  ],
+  "threads": [],
+  "communities": [
+    {
+      "id": "comm_liquid_lab",
+      "slug": "mastodon-liquid-lab",
+      "name": "Mastodon Liquid Lab",
+      "description": "Official demo community showcasing Liquid Glass UI, free custom tags, voice stages, forums, and bots.",
+      "category": "Design",
+      "visibility": "public",
+      "language": "English",
+      "ownerId": "u_elena",
+      "iconUrl": "",
+      "bannerUrl": "",
+      "accentColor": "#FF6900",
+      "tagText": "CORE",
+      "tagColor": "#FF6900",
+      "welcomeMessage": "Welcome to Mastodon Liquid Lab! Every customization feature—fonts, tags, HD voice, and stickers—is 100% free.",
+      "rules": [
+        "Treat every community member with respect and constructive curiosity.",
+        "Keep channel discussions on-topic and share high-signal feedback.",
+        "No spam, phishing links, or unsolicited promotions."
+      ],
+      "customEmojis": [
+        {
+          "id": "em_1",
+          "shortcode": ":masto_fire:",
+          "symbol": "🔥"
+        },
+        {
+          "id": "em_2",
+          "shortcode": ":liquid_gem:",
+          "symbol": "💎"
+        },
+        {
+          "id": "em_3",
+          "shortcode": ":orange_bolt:",
+          "symbol": "⚡"
+        }
+      ],
+      "customStickers": [
+        {
+          "id": "st_1",
+          "name": "Rocket Launch",
+          "symbol": "🚀"
+        },
+        {
+          "id": "st_2",
+          "name": "Sparkle Glass",
+          "symbol": "✨"
+        },
+        {
+          "id": "st_3",
+          "name": "Party Hare",
+          "symbol": "🐇"
+        }
+      ],
+      "autoMod": {
+        "spamDetection": true,
+        "blockedWords": [
+          "scamtoken",
+          "phishlink"
+        ],
+        "linkFiltering": false,
+        "inviteProtection": false
+      },
+      "bannedUserIds": [],
+      "isDemo": true,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "moderationConfig": {
+        "defaultWarningPoints": 1,
+        "autoSuspendAtPoints": 3,
+        "autoSuspendMinutes": 60,
+        "autoBanAtPoints": 5,
+        "appealsEnabled": true
+      },
+      "bannedUntil": {},
+      "banReasons": {},
+      "tags": [
+        "Design"
+      ],
+      "serverTheme": "glass-orange",
+      "serverBackground": "clean"
+    },
+    {
+      "id": "comm_oss_builders",
+      "slug": "open-source-builders",
+      "name": "Open Source Builders",
+      "description": "Demo engineering collective building real-time WebRTC, distributed systems, and open web tools.",
+      "category": "Technology",
+      "visibility": "public",
+      "language": "English",
+      "ownerId": "u_marcus",
+      "iconUrl": "",
+      "bannerUrl": "",
+      "accentColor": "#0EA5E9",
+      "tagText": "OSS",
+      "tagColor": "#0EA5E9",
+      "welcomeMessage": "Share what you are shipping today in #ship-log or hop into Pair Programming voice!",
+      "rules": [
+        "Share reproducible snippets when asking debugging questions.",
+        "Respect open-source licenses and credit contributors."
+      ],
+      "customEmojis": [
+        {
+          "id": "em_4",
+          "shortcode": ":ship_it:",
+          "symbol": "🚢"
+        }
+      ],
+      "customStickers": [
+        {
+          "id": "st_4",
+          "name": "Code Check",
+          "symbol": "✅"
+        }
+      ],
+      "autoMod": {
+        "spamDetection": true,
+        "blockedWords": [
+          "scamtoken"
+        ],
+        "linkFiltering": false,
+        "inviteProtection": false
+      },
+      "bannedUserIds": [],
+      "isDemo": true,
+      "createdAt": "2026-09-10T12:00:00.000Z",
+      "moderationConfig": {
+        "defaultWarningPoints": 1,
+        "autoSuspendAtPoints": 3,
+        "autoSuspendMinutes": 60,
+        "autoBanAtPoints": 5,
+        "appealsEnabled": true
+      },
+      "bannedUntil": {},
+      "banReasons": {},
+      "tags": [
+        "Technology"
+      ],
+      "serverTheme": "glass-orange",
+      "serverBackground": "clean"
+    },
+    {
+      "id": "comm_solaris_audio",
+      "slug": "solaris-audio",
+      "name": "Solaris Synth & Audio",
+      "description": "Demo sound design studio for modular synthesizers, live listening rooms, and lossless stems.",
+      "category": "Music",
+      "visibility": "public",
+      "language": "English",
+      "ownerId": "u_hana",
+      "iconUrl": "",
+      "bannerUrl": "",
+      "accentColor": "#F59E0B",
+      "tagText": "SYNTH",
+      "tagColor": "#F59E0B",
+      "welcomeMessage": "Plug in your headphones and drop your latest synth patch in #patch-notes!",
+      "rules": [
+        "Constructive audio critique only.",
+        "Label loudness peaks on experimental patches."
+      ],
+      "customEmojis": [
+        {
+          "id": "em_5",
+          "shortcode": ":synth_wave:",
+          "symbol": "🎛️"
+        }
+      ],
+      "customStickers": [
+        {
+          "id": "st_5",
+          "name": "Studio Headphones",
+          "symbol": "🎧"
+        }
+      ],
+      "autoMod": {
+        "spamDetection": true,
+        "blockedWords": [],
+        "linkFiltering": false,
+        "inviteProtection": false
+      },
+      "bannedUserIds": [],
+      "isDemo": true,
+      "createdAt": "2026-09-25T18:00:00.000Z",
+      "moderationConfig": {
+        "defaultWarningPoints": 1,
+        "autoSuspendAtPoints": 3,
+        "autoSuspendMinutes": 60,
+        "autoBanAtPoints": 5,
+        "appealsEnabled": true
+      },
+      "bannedUntil": {},
+      "banReasons": {},
+      "tags": [
+        "Music"
+      ],
+      "serverTheme": "glass-orange",
+      "serverBackground": "clean"
+    },
+    {
+      "id": "comm_cba78cb8f456",
+      "slug": "aurora-designers",
+      "name": "Aurora Designers",
+      "description": "Welcome to our new Mastodon community!",
+      "category": "Technology",
+      "visibility": "public",
+      "language": "English",
+      "ownerId": "u_demo_explorer",
+      "iconUrl": "",
+      "bannerUrl": "",
+      "accentColor": "#FF6900",
+      "tagText": "AURORA",
+      "tagColor": "#FF6900",
+      "welcomeMessage": "Welcome! Introduce yourself in #general.",
+      "rules": [
+        "Be respectful and constructive."
+      ],
+      "customEmojis": [
+        {
+          "id": "em_5f1665d0d527",
+          "shortcode": ":wave:",
+          "symbol": "👋"
+        }
+      ],
+      "customStickers": [
+        {
+          "id": "st_e1c84aa701a9",
+          "name": "Welcome",
+          "symbol": "🎉"
+        }
+      ],
+      "autoMod": {
+        "spamDetection": true,
+        "blockedWords": [],
+        "linkFiltering": false,
+        "inviteProtection": false
+      },
+      "bannedUserIds": [],
+      "createdAt": "2026-11-01T15:33:13.815Z",
+      "moderationConfig": {
+        "defaultWarningPoints": 1,
+        "autoSuspendAtPoints": 3,
+        "autoSuspendMinutes": 60,
+        "autoBanAtPoints": 5,
+        "appealsEnabled": true
+      },
+      "bannedUntil": {},
+      "banReasons": {},
+      "tags": [
+        "Technology"
+      ],
+      "serverTheme": "glass-orange",
+      "serverBackground": "clean"
+    }
+  ],
+  "communityMembers": [
+    {
+      "uid": "u_elena",
+      "communityId": "comm_liquid_lab",
+      "baseRole": "owner",
+      "roleIds": [
+        "comm_liquid_lab_role_architect"
+      ],
+      "tagId": "tag_design",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_demo_explorer",
+      "communityId": "comm_liquid_lab",
+      "baseRole": "admin",
+      "roleIds": [
+        "comm_liquid_lab_role_architect"
+      ],
+      "tagId": "tag_core",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_marcus",
+      "communityId": "comm_liquid_lab",
+      "baseRole": "moderator",
+      "roleIds": [],
+      "tagId": "tag_oss",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_hana",
+      "communityId": "comm_liquid_lab",
+      "baseRole": "member",
+      "roleIds": [],
+      "tagId": "tag_synth",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_marcus",
+      "communityId": "comm_oss_builders",
+      "baseRole": "owner",
+      "roleIds": [],
+      "tagId": "tag_oss",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_demo_explorer",
+      "communityId": "comm_oss_builders",
+      "baseRole": "member",
+      "roleIds": [],
+      "tagId": "tag_core",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_hana",
+      "communityId": "comm_solaris_audio",
+      "baseRole": "owner",
+      "roleIds": [],
+      "tagId": "tag_synth",
+      "joinedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "uid": "u_4e8b47755205",
+      "communityId": "comm_liquid_lab",
+      "baseRole": "member",
+      "roleIds": [],
+      "tagId": "tag_core",
+      "joinedAt": "2026-11-01T15:32:33.179Z"
+    },
+    {
+      "uid": "u_demo_explorer",
+      "communityId": "comm_cba78cb8f456",
+      "baseRole": "owner",
+      "roleIds": [],
+      "tagId": "tag_c206868c7a35",
+      "joinedAt": "2026-11-01T15:33:13.815Z"
+    },
+    {
+      "uid": "u_21819e595efa",
+      "communityId": "comm_liquid_lab",
+      "baseRole": "member",
+      "roleIds": [],
+      "tagId": "tag_core",
+      "joinedAt": "2026-11-01T15:36:20.869Z"
+    }
+  ],
+  "communityTags": [
+    {
+      "id": "tag_core",
+      "communityId": "comm_liquid_lab",
+      "label": "CORE",
+      "color": "#FF6900",
+      "visiblePublicly": true
+    },
+    {
+      "id": "tag_design",
+      "communityId": "comm_liquid_lab",
+      "label": "DESIGN",
+      "color": "#EC4899",
+      "visiblePublicly": true
+    },
+    {
+      "id": "tag_oss",
+      "communityId": "comm_oss_builders",
+      "label": "OSS",
+      "color": "#0EA5E9",
+      "visiblePublicly": true
+    },
+    {
+      "id": "tag_synth",
+      "communityId": "comm_solaris_audio",
+      "label": "SYNTH",
+      "color": "#F59E0B",
+      "visiblePublicly": true
+    },
+    {
+      "id": "tag_c206868c7a35",
+      "communityId": "comm_cba78cb8f456",
+      "label": "AURORA",
+      "color": "#FF6900",
+      "visiblePublicly": true
+    }
+  ],
+  "roles": [
+    {
+      "id": "comm_liquid_lab_role_owner",
+      "communityId": "comm_liquid_lab",
+      "name": "Owner",
+      "color": "#FF6900",
+      "icon": "crown",
+      "description": "Community founder with full sovereign permissions.",
+      "position": 1000,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "owner",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_liquid_lab_role_admin",
+      "communityId": "comm_liquid_lab",
+      "name": "Admin",
+      "color": "#F97316",
+      "icon": "shield",
+      "description": "Administrators managing channels, roles, and community safety.",
+      "position": 800,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "admin",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_liquid_lab_role_mod",
+      "communityId": "comm_liquid_lab",
+      "name": "Moderator",
+      "color": "#10B981",
+      "icon": "check-circle",
+      "description": "Moderators keeping conversations welcoming and spam-free.",
+      "position": 500,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "moderator",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": true,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_liquid_lab_role_member",
+      "communityId": "comm_liquid_lab",
+      "name": "Member",
+      "color": "#64748B",
+      "icon": "users",
+      "description": "Standard community member.",
+      "position": 200,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "member",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": false,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_liquid_lab_role_guest",
+      "communityId": "comm_liquid_lab",
+      "name": "Guest",
+      "color": "#94A3B8",
+      "icon": "eye",
+      "description": "Read-only visitor role.",
+      "position": 50,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "guest",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": false,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": false,
+        "edit_own_messages": false,
+        "delete_own_messages": false,
+        "delete_messages": false,
+        "attach_files": false,
+        "embed_links": false,
+        "add_reactions": false,
+        "use_custom_emojis": false,
+        "use_stickers": false,
+        "send_gifs": false,
+        "create_polls": false,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": false,
+        "speak_voice": false,
+        "share_video": false,
+        "share_screen": false,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_liquid_lab_role_architect",
+      "communityId": "comm_liquid_lab",
+      "name": "Glass Architect",
+      "color": "#EC4899",
+      "icon": "sparkles",
+      "description": "Contributors crafting Liquid Glass components and motion tokens.",
+      "position": 400,
+      "hoist": true,
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": true,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": false,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_oss_builders_role_owner",
+      "communityId": "comm_oss_builders",
+      "name": "Owner",
+      "color": "#FF6900",
+      "icon": "crown",
+      "description": "Community founder with full sovereign permissions.",
+      "position": 1000,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "owner",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_oss_builders_role_admin",
+      "communityId": "comm_oss_builders",
+      "name": "Admin",
+      "color": "#F97316",
+      "icon": "shield",
+      "description": "Administrators managing channels, roles, and community safety.",
+      "position": 800,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "admin",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_oss_builders_role_mod",
+      "communityId": "comm_oss_builders",
+      "name": "Moderator",
+      "color": "#10B981",
+      "icon": "check-circle",
+      "description": "Moderators keeping conversations welcoming and spam-free.",
+      "position": 500,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "moderator",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": true,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_oss_builders_role_member",
+      "communityId": "comm_oss_builders",
+      "name": "Member",
+      "color": "#64748B",
+      "icon": "users",
+      "description": "Standard community member.",
+      "position": 200,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "member",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": false,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_oss_builders_role_guest",
+      "communityId": "comm_oss_builders",
+      "name": "Guest",
+      "color": "#94A3B8",
+      "icon": "eye",
+      "description": "Read-only visitor role.",
+      "position": 50,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "guest",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": false,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": false,
+        "edit_own_messages": false,
+        "delete_own_messages": false,
+        "delete_messages": false,
+        "attach_files": false,
+        "embed_links": false,
+        "add_reactions": false,
+        "use_custom_emojis": false,
+        "use_stickers": false,
+        "send_gifs": false,
+        "create_polls": false,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": false,
+        "speak_voice": false,
+        "share_video": false,
+        "share_screen": false,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_solaris_audio_role_owner",
+      "communityId": "comm_solaris_audio",
+      "name": "Owner",
+      "color": "#FF6900",
+      "icon": "crown",
+      "description": "Community founder with full sovereign permissions.",
+      "position": 1000,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "owner",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_solaris_audio_role_admin",
+      "communityId": "comm_solaris_audio",
+      "name": "Admin",
+      "color": "#F97316",
+      "icon": "shield",
+      "description": "Administrators managing channels, roles, and community safety.",
+      "position": 800,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "admin",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_solaris_audio_role_mod",
+      "communityId": "comm_solaris_audio",
+      "name": "Moderator",
+      "color": "#10B981",
+      "icon": "check-circle",
+      "description": "Moderators keeping conversations welcoming and spam-free.",
+      "position": 500,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "moderator",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": true,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_solaris_audio_role_member",
+      "communityId": "comm_solaris_audio",
+      "name": "Member",
+      "color": "#64748B",
+      "icon": "users",
+      "description": "Standard community member.",
+      "position": 200,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "member",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": false,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_solaris_audio_role_guest",
+      "communityId": "comm_solaris_audio",
+      "name": "Guest",
+      "color": "#94A3B8",
+      "icon": "eye",
+      "description": "Read-only visitor role.",
+      "position": 50,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "guest",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": false,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": false,
+        "edit_own_messages": false,
+        "delete_own_messages": false,
+        "delete_messages": false,
+        "attach_files": false,
+        "embed_links": false,
+        "add_reactions": false,
+        "use_custom_emojis": false,
+        "use_stickers": false,
+        "send_gifs": false,
+        "create_polls": false,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": false,
+        "speak_voice": false,
+        "share_video": false,
+        "share_screen": false,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_cba78cb8f456_role_owner",
+      "communityId": "comm_cba78cb8f456",
+      "name": "Owner",
+      "color": "#FF6900",
+      "icon": "crown",
+      "description": "Community founder with full sovereign permissions.",
+      "position": 1000,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "owner",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_cba78cb8f456_role_admin",
+      "communityId": "comm_cba78cb8f456",
+      "name": "Admin",
+      "color": "#F97316",
+      "icon": "shield",
+      "description": "Administrators managing channels, roles, and community safety.",
+      "position": 800,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "admin",
+      "permissions": {
+        "manage_community": true,
+        "edit_server_profile": true,
+        "change_server_icon_banner": true,
+        "create_invitations": true,
+        "manage_channels": true,
+        "manage_categories": true,
+        "manage_roles": true,
+        "manage_members": true,
+        "manage_events": true,
+        "manage_announcements": true,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_cba78cb8f456_role_mod",
+      "communityId": "comm_cba78cb8f456",
+      "name": "Moderator",
+      "color": "#10B981",
+      "icon": "check-circle",
+      "description": "Moderators keeping conversations welcoming and spam-free.",
+      "position": 500,
+      "hoist": true,
+      "isDefault": true,
+      "baseType": "moderator",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": true,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": true,
+        "kick_members": true,
+        "timeout_members": true,
+        "warn_members": true,
+        "manage_warnings": true,
+        "manage_moderation": true,
+        "view_audit_logs": true,
+        "manage_reports": true,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": true,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": true,
+        "manage_messages": true,
+        "manage_threads": true,
+        "mention_everyone": true,
+        "manage_voice_rooms": true,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": true,
+        "deafen_members": true,
+        "move_members": true
+      },
+      "mentionable": true
+    },
+    {
+      "id": "comm_cba78cb8f456_role_member",
+      "communityId": "comm_cba78cb8f456",
+      "name": "Member",
+      "color": "#64748B",
+      "icon": "users",
+      "description": "Standard community member.",
+      "position": 200,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "member",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": true,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": true,
+        "edit_own_messages": true,
+        "delete_own_messages": true,
+        "delete_messages": false,
+        "attach_files": true,
+        "embed_links": true,
+        "add_reactions": true,
+        "use_custom_emojis": true,
+        "use_stickers": true,
+        "send_gifs": true,
+        "create_polls": true,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": true,
+        "speak_voice": true,
+        "share_video": true,
+        "share_screen": true,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    },
+    {
+      "id": "comm_cba78cb8f456_role_guest",
+      "communityId": "comm_cba78cb8f456",
+      "name": "Guest",
+      "color": "#94A3B8",
+      "icon": "eye",
+      "description": "Read-only visitor role.",
+      "position": 50,
+      "hoist": false,
+      "isDefault": true,
+      "baseType": "guest",
+      "permissions": {
+        "manage_community": false,
+        "edit_server_profile": false,
+        "change_server_icon_banner": false,
+        "create_invitations": false,
+        "manage_channels": false,
+        "manage_categories": false,
+        "manage_roles": false,
+        "manage_members": false,
+        "manage_events": false,
+        "manage_announcements": false,
+        "view_channel": true,
+        "ban_members": false,
+        "kick_members": false,
+        "timeout_members": false,
+        "warn_members": false,
+        "manage_warnings": false,
+        "manage_moderation": false,
+        "view_audit_logs": false,
+        "manage_reports": false,
+        "send_messages": false,
+        "edit_own_messages": false,
+        "delete_own_messages": false,
+        "delete_messages": false,
+        "attach_files": false,
+        "embed_links": false,
+        "add_reactions": false,
+        "use_custom_emojis": false,
+        "use_stickers": false,
+        "send_gifs": false,
+        "create_polls": false,
+        "manage_polls": false,
+        "manage_messages": false,
+        "manage_threads": false,
+        "mention_everyone": false,
+        "manage_voice_rooms": false,
+        "join_voice": false,
+        "speak_voice": false,
+        "share_video": false,
+        "share_screen": false,
+        "mute_members": false,
+        "deafen_members": false,
+        "move_members": false
+      },
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_ll_info",
+      "communityId": "comm_liquid_lab",
+      "name": "Information",
+      "position": 0,
+      "overrides": []
+    },
+    {
+      "id": "cat_ll_chat",
+      "communityId": "comm_liquid_lab",
+      "name": "Community Spaces",
+      "position": 1,
+      "overrides": []
+    },
+    {
+      "id": "cat_ll_voice",
+      "communityId": "comm_liquid_lab",
+      "name": "Voice & Stage",
+      "position": 2,
+      "overrides": []
+    },
+    {
+      "id": "cat_oss_main",
+      "communityId": "comm_oss_builders",
+      "name": "Engineering",
+      "position": 0,
+      "overrides": []
+    },
+    {
+      "id": "cat_sol_main",
+      "communityId": "comm_solaris_audio",
+      "name": "Sound Lab",
+      "position": 0,
+      "overrides": []
+    },
+    {
+      "id": "cat_dade13b829c2",
+      "communityId": "comm_cba78cb8f456",
+      "name": "General",
+      "position": 0,
+      "overrides": []
+    },
+    {
+      "id": "cat_0c9e1fcbd1f0",
+      "communityId": "comm_cba78cb8f456",
+      "name": "Voice & Stage",
+      "position": 1,
+      "overrides": []
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch_ll_welcome",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_info",
+      "name": "announcements",
+      "type": "announcement",
+      "description": "Official Mastodon platform updates & release notes.",
+      "icon": "megaphone",
+      "position": 0,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_ll_general",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_chat",
+      "name": "general-lounge",
+      "type": "text",
+      "description": "Main community discussion — try @mentions, polls, reactions, or `/` bot commands!",
+      "icon": "hash",
+      "position": 1,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_ll_forum",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_chat",
+      "name": "design-forum",
+      "type": "forum",
+      "description": "Structured UI/UX threads, feature proposals, and critiques.",
+      "icon": "message-square",
+      "position": 2,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_ll_media",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_chat",
+      "name": "glass-showcase",
+      "type": "media",
+      "description": "Share screenshots, motion reels, wallpapers, and custom themes.",
+      "icon": "image",
+      "position": 3,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_ll_private",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_chat",
+      "name": "architect-sanctum",
+      "type": "private",
+      "description": "Role-restricted coordination channel for Owners, Admins, and Glass Architects.",
+      "icon": "lock",
+      "position": 4,
+      "slowModeSeconds": 5,
+      "restrictedRoleIds": [
+        "comm_liquid_lab_role_architect"
+      ],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_ll_voice",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_voice",
+      "name": "Studio Voice Room",
+      "type": "voice",
+      "description": "Real-time WebRTC voice, video, and screen sharing.",
+      "icon": "volume-2",
+      "position": 5,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_ll_stage",
+      "communityId": "comm_liquid_lab",
+      "categoryId": "cat_ll_voice",
+      "name": "Townhall Stage",
+      "type": "stage",
+      "description": "Live keynote stage room with speaker & audience controls.",
+      "icon": "radio",
+      "position": 6,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_oss_general",
+      "communityId": "comm_oss_builders",
+      "categoryId": "cat_oss_main",
+      "name": "ship-log",
+      "type": "text",
+      "description": "Show off your latest commits and benchmarks.",
+      "icon": "hash",
+      "position": 0,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_oss_voice",
+      "communityId": "comm_oss_builders",
+      "categoryId": "cat_oss_main",
+      "name": "Pair Programming",
+      "type": "voice",
+      "description": "Screen share & live debugging room.",
+      "icon": "volume-2",
+      "position": 1,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_sol_general",
+      "communityId": "comm_solaris_audio",
+      "categoryId": "cat_sol_main",
+      "name": "patch-notes",
+      "type": "text",
+      "description": "Discuss synth patches, audio routing, and acoustics.",
+      "icon": "hash",
+      "position": 0,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_sol_voice",
+      "communityId": "comm_solaris_audio",
+      "categoryId": "cat_sol_main",
+      "name": "Listening Room",
+      "type": "voice",
+      "description": "High-clarity WebRTC listening session.",
+      "icon": "volume-2",
+      "position": 1,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_5c507d3d89b8",
+      "communityId": "comm_cba78cb8f456",
+      "categoryId": "cat_dade13b829c2",
+      "name": "announcements",
+      "type": "announcement",
+      "description": "Important updates and community news.",
+      "icon": "megaphone",
+      "position": 0,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_68bf86b955e2",
+      "communityId": "comm_cba78cb8f456",
+      "categoryId": "cat_dade13b829c2",
+      "name": "general",
+      "type": "text",
+      "description": "Main community chat.",
+      "icon": "hash",
+      "position": 1,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_00e42abc9349",
+      "communityId": "comm_cba78cb8f456",
+      "categoryId": "cat_dade13b829c2",
+      "name": "community-forum",
+      "type": "forum",
+      "description": "Structured topic threads.",
+      "icon": "message-square",
+      "position": 2,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    },
+    {
+      "id": "ch_b14aadfe714e",
+      "communityId": "comm_cba78cb8f456",
+      "categoryId": "cat_0c9e1fcbd1f0",
+      "name": "Main Voice Lounge",
+      "type": "voice",
+      "description": "Live voice, video, and screen sharing.",
+      "icon": "volume-2",
+      "position": 3,
+      "slowModeSeconds": 0,
+      "restrictedRoleIds": [],
+      "overrides": [],
+      "readOnly": false
+    }
+  ],
+  "invites": [
+    {
+      "code": "LIQUID27",
+      "communityId": "comm_liquid_lab",
+      "creatorId": "u_elena",
+      "maxUses": 0,
+      "uses": 14,
+      "expiresAt": null,
+      "revoked": false,
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "code": "OSSBUILD",
+      "communityId": "comm_oss_builders",
+      "creatorId": "u_marcus",
+      "maxUses": 100,
+      "uses": 8,
+      "expiresAt": null,
+      "revoked": false,
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "code": "AURORA61",
+      "communityId": "comm_cba78cb8f456",
+      "creatorId": "u_demo_explorer",
+      "maxUses": 0,
+      "uses": 0,
+      "expiresAt": null,
+      "revoked": false,
+      "createdAt": "2026-11-01T15:33:13.815Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_liquid_showcase",
+      "communityId": "comm_liquid_lab",
+      "creatorId": "u_elena",
+      "title": "iOS 27 Liquid Glass Live Design Jam",
+      "description": "Interactive community session exploring translucent depth, optical contrast, and custom profile themes.",
+      "startsAt": "2026-11-05T18:00:00.000Z",
+      "location": "Townhall Stage (Online)",
+      "isOnline": true,
+      "bannerColor": "#FF6900",
+      "interestedIds": [
+        "u_marcus"
+      ],
+      "goingIds": [
+        "u_elena",
+        "u_demo_explorer",
+        "u_hana"
+      ],
+      "reminderSetIds": [
+        "u_demo_explorer"
+      ],
+      "status": "scheduled",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "ev_webrtc_workshop",
+      "communityId": "comm_oss_builders",
+      "creatorId": "u_marcus",
+      "title": "Zero-Cost WebRTC Mesh & LiveKit Architecture Deep Dive",
+      "description": "Hands-on walkthrough of STUN/TURN NAT traversal, screen sharing, and audio spatialization.",
+      "startsAt": "2026-11-08T19:30:00.000Z",
+      "location": "Pair Programming Voice Room",
+      "isOnline": true,
+      "bannerColor": "#0EA5E9",
+      "interestedIds": [
+        "u_demo_explorer"
+      ],
+      "goingIds": [
+        "u_marcus"
+      ],
+      "reminderSetIds": [],
+      "status": "scheduled",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "polls": [
+    {
+      "id": "poll_seed_1",
+      "communityId": "comm_liquid_lab",
+      "channelId": "ch_ll_general",
+      "creatorId": "u_elena",
+      "question": "Which free Display Name Effect is your favorite on Mastodon?",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Prism Iridescent",
+          "voterIds": [
+            "u_elena",
+            "u_hana"
+          ]
+        },
+        {
+          "id": "opt_2",
+          "text": "Solar Orange Gradient",
+          "voterIds": [
+            "u_demo_explorer"
+          ]
+        },
+        {
+          "id": "opt_3",
+          "text": "Cyber Neon Glow",
+          "voterIds": [
+            "u_marcus"
+          ]
+        },
+        {
+          "id": "opt_4",
+          "text": "Toon Ink Outline",
+          "voterIds": []
+        }
+      ],
+      "expiresAt": "2026-12-01T00:00:00.000Z",
+      "allowedRoleIds": [],
+      "status": "open",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "forumPosts": [
+    {
+      "id": "fp_seed_1",
+      "communityId": "comm_liquid_lab",
+      "channelId": "ch_ll_forum",
+      "authorId": "u_elena",
+      "title": "Balancing Frosted Blur Radius for WCAG AA Readability",
+      "description": "Sharing our benchmark tokens: 24px backdrop blur paired with 78% surface alpha in light mode and 72% obsidian surface alpha in dark mode keeps body copy above 7:1 contrast.",
+      "tags": [
+        "Design System",
+        "Accessibility"
+      ],
+      "reactions": [
+        {
+          "emoji": "💎",
+          "userIds": [
+            "u_demo_explorer",
+            "u_marcus"
+          ]
+        }
+      ],
+      "replies": [
+        {
+          "id": "fpr_1",
+          "authorId": "u_marcus",
+          "content": "Tested on Android & desktop Chromium—compositor frame times stay well under 4ms!",
+          "createdAt": "2026-11-01T14:15:00.000Z"
+        }
+      ],
+      "pinned": true,
+      "createdAt": "2026-11-01T13:55:00.000Z"
+    }
+  ],
+  "webhooks": [
+    {
+      "id": "wh_release_feed",
+      "communityId": "comm_liquid_lab",
+      "channelId": "ch_ll_welcome",
+      "creatorId": "u_elena",
+      "name": "GitHub Release Notifier",
+      "maskedToken": "whsec_••••••••9f4a",
+      "secretToken": "whsec_internal_server_only_8812399f4a",
+      "events": [
+        "release.published",
+        "deployment.succeeded"
+      ],
+      "active": true,
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "bots": [
+    {
+      "id": "bot_mastobot",
+      "communityId": "comm_liquid_lab",
+      "ownerId": "u_elena",
+      "name": "MastoBot",
+      "prefix": "/",
+      "description": "Official utility bot for instant dice rolls, server stats, and welcome helpers.",
+      "commands": [
+        "/help",
+        "/ping",
+        "/roll",
+        "/stats"
+      ],
+      "permissions": [
+        "send_messages",
+        "manage_events"
+      ],
+      "active": true,
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "moderationLogs": [],
+  "auditLogs": [
+    {
+      "id": "audit_3db6c50ceaf2",
+      "actorId": "u_21819e595efa",
+      "scopeId": "platform",
+      "event": "USER_REGISTERED",
+      "summary": "Registered @masto_7372",
+      "createdAt": "2026-11-01T15:36:20.932Z"
+    },
+    {
+      "id": "audit_e3173db541cd",
+      "actorId": "u_demo_explorer",
+      "scopeId": "comm_cba78cb8f456",
+      "event": "COMMUNITY_CREATED",
+      "summary": "Created community Aurora Designers",
+      "createdAt": "2026-11-01T15:33:13.815Z"
+    },
+    {
+      "id": "audit_9978421ff93e",
+      "actorId": "u_4e8b47755205",
+      "scopeId": "platform",
+      "event": "USER_REGISTERED",
+      "summary": "Registered @hare_7146",
+      "createdAt": "2026-11-01T15:32:33.249Z"
+    },
+    {
+      "id": "audit_seed_1",
+      "actorId": "u_elena",
+      "scopeId": "comm_liquid_lab",
+      "event": "COMMUNITY_INITIALIZED",
+      "summary": "Initialized Mastodon Liquid Lab with default RBAC roles and auto-moderation.",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_seed_1",
+      "reporterId": "u_marcus",
+      "targetType": "message",
+      "targetId": "msg_demo_flagged",
+      "communityId": "comm_oss_builders",
+      "reason": "Demo safety report: Unsolicited crypto promotion link tested against auto-mod.",
+      "status": "open",
+      "createdAt": "2026-11-01T13:30:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_de006ebdc2c7",
+      "recipientId": "u_21819e595efa",
+      "senderId": "u_elena",
+      "category": "system",
+      "title": "Welcome to Mastodon!",
+      "body": "Verify your email with code 218178 in Account Settings, or customize your Display Name Font & Effects for free.",
+      "linkTarget": {
+        "nav": "settings"
+      },
+      "read": false,
+      "createdAt": "2026-11-01T15:36:20.932Z"
+    },
+    {
+      "id": "notif_f505d917b183",
+      "recipientId": "u_4e8b47755205",
+      "senderId": "u_elena",
+      "category": "system",
+      "title": "Welcome to Mastodon!",
+      "body": "Verify your email with code 245869 in Account Settings, or customize your Display Name Font & Effects for free.",
+      "linkTarget": {
+        "nav": "settings"
+      },
+      "read": false,
+      "createdAt": "2026-11-01T15:32:33.249Z"
+    },
+    {
+      "id": "notif_seed_1",
+      "recipientId": "u_demo_explorer",
+      "senderId": "u_elena",
+      "category": "mention",
+      "title": "Elena Rostova mentioned you in #general-lounge",
+      "body": "Hey @mastodon_explorer! We just enabled all 10 Display Name Fonts...",
+      "linkTarget": {
+        "nav": "communities",
+        "communityId": "comm_liquid_lab",
+        "channelId": "ch_ll_general"
+      },
+      "read": false,
+      "createdAt": "2026-11-01T14:05:00.000Z"
+    },
+    {
+      "id": "notif_seed_2",
+      "recipientId": "u_demo_explorer",
+      "senderId": "u_hana",
+      "category": "friend_request",
+      "title": "New friend request from Hana Takahashi (@hana.pixel)",
+      "body": "Accept or decline in your Friends tab.",
+      "linkTarget": {
+        "nav": "friends"
+      },
+      "read": false,
+      "createdAt": "2026-11-01T14:10:00.000Z"
+    }
+  ],
+  "savedMessages": [
+    {
+      "id": "saved_seed_1",
+      "uid": "u_demo_explorer",
+      "note": "Invite code for Mastodon Liquid Lab: LIQUID27 (Permanent, unlimited uses)",
+      "sourceLabel": "#announcements · Mastodon Liquid Lab",
+      "originalMessageId": "msg_seed_1",
+      "attachments": [],
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "platformAnnouncements": [
+    {
+      "id": "ann_seed_1",
+      "title": "Welcome to Mastodon — 100% Free Customization & Real-Time Communities",
+      "body": "Enjoy custom fonts, iridescent name effects, community tags, and WebRTC voice/video rooms with zero subscription tiers.",
+      "createdAt": "2026-11-01T14:00:00.000Z",
+      "authorId": "u_demo_explorer"
+    }
+  ],
+  "systemConfig": {
+    "registrationOpen": true,
+    "maxUploadMb": 25,
+    "maxVoiceParticipants": 16,
+    "rateLimitPerMinute": 90,
+    "strictMediaReview": false
+  },
+  "warnings": [],
+  "appeals": [],
+  "globalEmojis": [
+    {
+      "id": "gem_ali",
+      "shortcode": ":ali:",
+      "name": "ali",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23FF6900%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23F59E0B%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%98%8E%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EALI%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": false,
+      "category": "Characters",
+      "scope": "global",
+      "uploaderId": "u_demo_explorer",
+      "uploaderUsername": "mastodon_explorer",
+      "usageCount": 42,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gem_adam",
+      "shortcode": ":adam:",
+      "name": "adam",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230EA5E9%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%236366F1%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%9A%80%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EADAM%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": false,
+      "category": "Characters",
+      "scope": "global",
+      "uploaderId": "u_marcus",
+      "uploaderUsername": "marcus_rtc",
+      "usageCount": 37,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gem_happy",
+      "shortcode": ":happy:",
+      "name": "happy",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2310B981%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23FACC15%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%3CanimateTransform%20attributeName%3D%22transform%22%20type%3D%22scale%22%20values%3D%221%3B1.08%3B1%22%20dur%3D%221.4s%22%20repeatCount%3D%22indefinite%22%20additive%3D%22sum%22%20%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%98%84%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EHAPPY%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": true,
+      "category": "Reactions",
+      "scope": "global",
+      "uploaderId": "u_elena",
+      "uploaderUsername": "elena.ui",
+      "usageCount": 64,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gem_masto_hare",
+      "shortcode": ":masto_hare:",
+      "name": "masto_hare",
+      "imageUrl": "/assets/aistudio/image_6d3f83c3.png",
+      "mimeType": "image/png",
+      "animated": false,
+      "category": "Community",
+      "scope": "global",
+      "uploaderId": "u_demo_explorer",
+      "uploaderUsername": "mastodon_explorer",
+      "usageCount": 89,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gem_liquid_fire",
+      "shortcode": ":liquid_fire:",
+      "name": "liquid_fire",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23FF6900%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23EF4444%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%3CanimateTransform%20attributeName%3D%22transform%22%20type%3D%22scale%22%20values%3D%221%3B1.08%3B1%22%20dur%3D%221.4s%22%20repeatCount%3D%22indefinite%22%20additive%3D%22sum%22%20%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%94%A5%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EHYPE%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": true,
+      "category": "Reactions",
+      "scope": "global",
+      "uploaderId": "u_elena",
+      "uploaderUsername": "elena.ui",
+      "usageCount": 51,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gem_party_star",
+      "shortcode": ":party_star:",
+      "name": "party_star",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23EC4899%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23FF6900%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%3CanimateTransform%20attributeName%3D%22transform%22%20type%3D%22scale%22%20values%3D%221%3B1.08%3B1%22%20dur%3D%221.4s%22%20repeatCount%3D%22indefinite%22%20additive%3D%22sum%22%20%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%8C%9F%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EGG!%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": true,
+      "category": "Celebration",
+      "scope": "global",
+      "uploaderId": "u_hana",
+      "uploaderUsername": "hana.pixel",
+      "usageCount": 29,
+      "featured": false,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "stickerPacks": [
+    {
+      "id": "pack_liquid_hares",
+      "name": "Liquid Glass Hares",
+      "description": "Official Mastodon expressive sticker pack shared across every chat and server.",
+      "scope": "global",
+      "creatorId": "u_elena",
+      "creatorUsername": "elena.ui",
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "pack_cyber_vibes",
+      "name": "Ship It & Synth Vibes",
+      "description": "Animated celebration stickers for builders, gamers, and late-night voice rooms.",
+      "scope": "global",
+      "creatorId": "u_marcus",
+      "creatorUsername": "marcus_rtc",
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ],
+  "globalStickers": [
+    {
+      "id": "gst_welcome_wave",
+      "name": "Welcome Wave",
+      "description": "Warm orange wave greeting sticker",
+      "packId": "pack_liquid_hares",
+      "packName": "Liquid Glass Hares",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23FF6900%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23FFB347%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%3CanimateTransform%20attributeName%3D%22transform%22%20type%3D%22scale%22%20values%3D%221%3B1.08%3B1%22%20dur%3D%221.4s%22%20repeatCount%3D%22indefinite%22%20additive%3D%22sum%22%20%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%91%8B%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EHELLO!%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": true,
+      "category": "Greetings",
+      "scope": "global",
+      "uploaderId": "u_elena",
+      "uploaderUsername": "elena.ui",
+      "usageCount": 55,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gst_leaping_hare",
+      "name": "Mastodon Leap",
+      "description": "Official Mastodon leaping hare emblem sticker",
+      "packId": "pack_liquid_hares",
+      "packName": "Liquid Glass Hares",
+      "imageUrl": "/assets/aistudio/image_6d3f83c3.png",
+      "mimeType": "image/png",
+      "animated": false,
+      "category": "Community",
+      "scope": "global",
+      "uploaderId": "u_demo_explorer",
+      "uploaderUsername": "mastodon_explorer",
+      "usageCount": 72,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gst_ship_rocket",
+      "name": "Shipped to Prod",
+      "description": "Launch rocket celebration sticker",
+      "packId": "pack_cyber_vibes",
+      "packName": "Ship It & Synth Vibes",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230EA5E9%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23FF6900%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%3CanimateTransform%20attributeName%3D%22transform%22%20type%3D%22scale%22%20values%3D%221%3B1.08%3B1%22%20dur%3D%221.4s%22%20repeatCount%3D%22indefinite%22%20additive%3D%22sum%22%20%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%9A%80%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3ESHIPPED%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": true,
+      "category": "Expressive",
+      "scope": "global",
+      "uploaderId": "u_marcus",
+      "uploaderUsername": "marcus_rtc",
+      "usageCount": 48,
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": "gst_synth_jam",
+      "name": "Synth Jamming",
+      "description": "Late-night modular synth vibes",
+      "packId": "pack_cyber_vibes",
+      "packName": "Ship It & Synth Vibes",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23F59E0B%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23EC4899%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22116%22%20height%3D%22116%22%20rx%3D%2230%22%20fill%3D%22url(%23g)%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cg%20transform%3D%22translate(64%2C60)%22%3E%3CanimateTransform%20attributeName%3D%22transform%22%20type%3D%22scale%22%20values%3D%221%3B1.08%3B1%22%20dur%3D%221.4s%22%20repeatCount%3D%22indefinite%22%20additive%3D%22sum%22%20%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%226%22%20text-anchor%3D%22middle%22%20font-size%3D%2252%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3E%F0%9F%8E%A7%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2290%22%20width%3D%2288%22%20height%3D%2224%22%20rx%3D%2212%22%20fill%3D%22%230f172a%22%20fill-opacity%3D%220.78%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2264%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-size%3D%2213%22%20font-weight%3D%22800%22%20font-family%3D%22system-ui%2C%20sans-serif%22%3EVIBES%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "mimeType": "image/svg+xml",
+      "animated": true,
+      "category": "Vibes",
+      "scope": "global",
+      "uploaderId": "u_hana",
+      "uploaderUsername": "hana.pixel",
+      "usageCount": 34,
+      "featured": false,
+      "status": "approved",
+      "createdAt": "2026-11-01T14:00:00.000Z"
+    }
+  ]
+}

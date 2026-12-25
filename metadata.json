@@ -1,0 +1,6 @@
+{
+  "name": "Happer",
+  "description": "Happer by OpenOS — a modern all-in-one social, messaging, voice/video, and community platform with smooth design and free customization.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

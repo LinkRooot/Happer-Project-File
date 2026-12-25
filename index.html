@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happer</title>
+    <meta name="description" content="A modern all-in-one social, messaging, voice/video, and community platform with smooth design and free customization." />
+    <meta property="og:title" content="Happer" />
+    <meta property="og:description" content="A modern all-in-one social, messaging, voice/video, and community platform with smooth design and free customization." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FCCD31" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Happer" />
+    <meta name="application-name" content="Happer" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="serviceworker" href="/sw.js" scope="/" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="shortcut icon" type="image/png" href="/assets/aistudio/IMG_6302_60b138a2.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Cinzel+Decorative:wght@700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Lobster+Two:ital,wght@0,700;1,700&family=Outfit:wght@400;500;600;700;800&family=Pacifico&family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Righteous&family=Shrikhand&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        (function() {
+          function registerHapperSW() {
+            navigator.serviceWorker.register('/sw.js', { scope: '/' })
+              .then(function(reg) {
+                console.log('[PWA] Service Worker registered:', reg.scope);
+              })
+              .catch(function(err) {
+                console.warn('[PWA] Service Worker registration:', err);
+              });
+          }
+          if (document.readyState === 'complete' || document.readyState === 'interactive') {
+            registerHapperSW();
+          } else {
+            window.addEventListener('DOMContentLoaded', registerHapperSW, { once: true });
+            window.addEventListener('load', registerHapperSW, { once: true });
+          }
+        })();
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
